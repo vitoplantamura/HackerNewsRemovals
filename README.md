@@ -107,3 +107,6 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [50676517](https://news.social-protocols.org/stats?id=50676517) #27 6 points 4 comments -> [Nations Must Die](https://marvindanig.com/blog/nations-must-die/)<!-- HN:50676517:end --><!-- HN:50679459:start -->
 * [50679459](https://news.social-protocols.org/stats?id=50679459) #9 14 points 8 comments -> [10x faster than Spark on a laptop](https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark)<!-- HN:50679459:end --><!-- HN:50680168:start -->
 * [50680168](https://news.social-protocols.org/stats?id=50680168) #1 466 points 114 comments -> [Donald Knuth suspends error bounties due to an influx of AI-generated reports](https://cs.stanford.edu/~knuth/moratorium.html)<!-- HN:50680168:end -->
+#### **Sunday, November 29, 2026**
+<!-- HN:50684905:start -->
+* [50684905](https://news.social-protocols.org/stats?id=50684905) #30 6 points 0 comments -> [Show HN: Interactive model benchmarks from routing real development work](https://oreshkin-model-atlas.cybertest.workers.dev/)<!-- HN:50684905:end -->
