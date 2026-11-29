@@ -43,15 +43,6 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 
 **NOTE**: always check whether a Story is a duplicate or not: this is a very reasonable reason for removal and unfortunately I have no way of automatically determining it in the service!
 
-#### **Sunday, November 22, 2026**
-<!-- HN:50595122:start -->
-* [50595122](https://news.social-protocols.org/stats?id=50595122) #4 9 points 1 comments -> [(Supposed) ex-Rockstar employee: GTAVI creates psychological profiles, sells it](https://www.resetera.com/threads/supposed-ex-rockstar-employee-gtavi-creates-personality-profiles-based-on-gameplay-decisions-sells-them-to-outside-companies.1694417/)<!-- HN:50595122:end --><!-- HN:50595256:start -->
-* [50595256](https://news.social-protocols.org/stats?id=50595256) #10 14 points 3 comments -> [Supposed Fired Rockstar Engineer Says GTAVI Makes Psychological Profiles](https://www.gadgetreview.com/man-claiming-to-be-fired-rockstar-engineer-says-gta-6-is-secretly-tracking-player-behavior-and-reporting-it-to-take-two)<!-- HN:50595256:end --><!-- HN:50595725:start -->
-* [50595725](https://news.social-protocols.org/stats?id=50595725) #13 22 points 40 comments -> [The Most Popular Car Colors in America](https://www.iseecars.com/most-popular-car-colors-study)<!-- HN:50595725:end --><!-- HN:50596511:start -->
-* [50596511](https://news.social-protocols.org/stats?id=50596511) #3 74 points 14 comments -> [AI Supply Chain Security: What Canary Tokens Found](https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens)<!-- HN:50596511:end --><!-- HN:50533945:start -->
-* [50533945](https://news.social-protocols.org/stats?id=50533945) #4 203 points 63 comments -> [A real Linux kernel, compiled to WebAssembly](https://github.com/pithings/unkernel)<!-- HN:50533945:end --><!-- HN:50604742:start -->
-* [50604742](https://news.social-protocols.org/stats?id=50604742) #16 25 points 4 comments -> [Invalidity of the Alpoge Proposed Proof of the Riemann Hypothesis](https://philpapers.org/rec/NIEIOT-2)<!-- HN:50604742:end --><!-- HN:50604959:start -->
-* [50604959](https://news.social-protocols.org/stats?id=50604959) #19 35 points 35 comments -> [Do Not Accept](https://donotaccept.ai/)<!-- HN:50604959:end -->
 #### **Monday, November 23, 2026**
 <!-- HN:50607591:start -->
 * [50607591](https://news.social-protocols.org/stats?id=50607591) #10 8 points 3 comments -> [Mass destruction of weapons](https://computer.rip/2026-11-22-mass-destruction-of-weapons.html)<!-- HN:50607591:end --><!-- HN:50609079:start -->
