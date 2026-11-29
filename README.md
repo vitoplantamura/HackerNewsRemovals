@@ -110,4 +110,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 #### **Sunday, November 29, 2026**
 <!-- HN:50684905:start -->
 * [50684905](https://news.social-protocols.org/stats?id=50684905) #30 6 points 0 comments -> [Show HN: Interactive model benchmarks from routing real development work](https://oreshkin-model-atlas.cybertest.workers.dev/)<!-- HN:50684905:end --><!-- HN:50688387:start -->
-* [50688387](https://news.social-protocols.org/stats?id=50688387) #15 3 points 0 comments -> [Dario Amodi – Geohot](https://geohot.github.io//blog/jekyll/update/2026/11/29/dario-amodei.html)<!-- HN:50688387:end -->
+* [50688387](https://news.social-protocols.org/stats?id=50688387) #15 3 points 0 comments -> [Dario Amodi – Geohot](https://geohot.github.io//blog/jekyll/update/2026/11/29/dario-amodei.html)<!-- HN:50688387:end --><!-- HN:50688802:start -->
+* [50688802](https://news.social-protocols.org/stats?id=50688802) #25 13 points 1 comments -> [A Clear Case of Treason](https://deanblundell.substack.com/p/breaking-iran-used-elon-musks-starlink)<!-- HN:50688802:end -->
