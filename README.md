@@ -109,4 +109,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [50680168](https://news.social-protocols.org/stats?id=50680168) #1 466 points 114 comments -> [Donald Knuth suspends error bounties due to an influx of AI-generated reports](https://cs.stanford.edu/~knuth/moratorium.html)<!-- HN:50680168:end -->
 #### **Sunday, November 29, 2026**
 <!-- HN:50684905:start -->
-* [50684905](https://news.social-protocols.org/stats?id=50684905) #30 6 points 0 comments -> [Show HN: Interactive model benchmarks from routing real development work](https://oreshkin-model-atlas.cybertest.workers.dev/)<!-- HN:50684905:end -->
+* [50684905](https://news.social-protocols.org/stats?id=50684905) #30 6 points 0 comments -> [Show HN: Interactive model benchmarks from routing real development work](https://oreshkin-model-atlas.cybertest.workers.dev/)<!-- HN:50684905:end --><!-- HN:50688387:start -->
+* [50688387](https://news.social-protocols.org/stats?id=50688387) #15 3 points 0 comments -> [Dario Amodi – Geohot](https://geohot.github.io//blog/jekyll/update/2026/11/29/dario-amodei.html)<!-- HN:50688387:end -->
