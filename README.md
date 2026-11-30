@@ -114,3 +114,6 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [50689285](https://news.social-protocols.org/stats?id=50689285) #26 20 points 11 comments -> [Millions of Children Are Losing Food Stamps](https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html)<!-- HN:50689285:end --><!-- HN:50689943:start -->
 * [50689943](https://news.social-protocols.org/stats?id=50689943) #4 -> [GTA VI Ported to the Browser](https://grandtheftgta.com/)<!-- HN:50689943:end --><!-- HN:50692668:start -->
 * [50692668](https://news.social-protocols.org/stats?id=50692668) #22 11 points 1 comments -> ['Some' Say the New York Times Has a Genocidal Pro-Israel Bias](https://zeteo.com/p/some-say-the-new-york-times-has-a)<!-- HN:50692668:end -->
+#### **Monday, November 30, 2026**
+<!-- HN:50693352:start -->
+* [50693352](https://news.social-protocols.org/stats?id=50693352) #16 7 points 2 comments -> [The BBC and the Myth of Impartiality](https://insights.mediaintegrity.center/p/the-bbc-and-the-myth-of-impartiality)<!-- HN:50693352:end -->
