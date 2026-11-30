@@ -107,4 +107,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [50692668](https://news.social-protocols.org/stats?id=50692668) #22 11 points 1 comments -> ['Some' Say the New York Times Has a Genocidal Pro-Israel Bias](https://zeteo.com/p/some-say-the-new-york-times-has-a)<!-- HN:50692668:end -->
 #### **Monday, November 30, 2026**
 <!-- HN:50693352:start -->
-* [50693352](https://news.social-protocols.org/stats?id=50693352) #16 7 points 2 comments -> [The BBC and the Myth of Impartiality](https://insights.mediaintegrity.center/p/the-bbc-and-the-myth-of-impartiality)<!-- HN:50693352:end -->
+* [50693352](https://news.social-protocols.org/stats?id=50693352) #16 7 points 2 comments -> [The BBC and the Myth of Impartiality](https://insights.mediaintegrity.center/p/the-bbc-and-the-myth-of-impartiality)<!-- HN:50693352:end --><!-- HN:50692564:start -->
+* [50692564](https://news.social-protocols.org/stats?id=50692564) #5 274 points 160 comments -> [MIT cryptography workshop had a panel on "Understanding the Anthropic results"](https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3)<!-- HN:50692564:end -->
