@@ -107,5 +107,4 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [50692668](https://news.social-protocols.org/stats?id=50692668) #22 11 points 1 comments -> ['Some' Say the New York Times Has a Genocidal Pro-Israel Bias](https://zeteo.com/p/some-say-the-new-york-times-has-a)<!-- HN:50692668:end -->
 #### **Monday, November 30, 2026**
 <!-- HN:50693352:start -->
-* [50693352](https://news.social-protocols.org/stats?id=50693352) #16 7 points 2 comments -> [The BBC and the Myth of Impartiality](https://insights.mediaintegrity.center/p/the-bbc-and-the-myth-of-impartiality)<!-- HN:50693352:end --><!-- HN:50692780:start -->
-* [50692780](https://news.social-protocols.org/stats?id=50692780) #21 118 points 79 comments -> [ICE Is Spiking Its Use of Flock Cameras to Apprehend Immigrants](https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops)<!-- HN:50692780:end -->
+* [50693352](https://news.social-protocols.org/stats?id=50693352) #16 7 points 2 comments -> [The BBC and the Myth of Impartiality](https://insights.mediaintegrity.center/p/the-bbc-and-the-myth-of-impartiality)<!-- HN:50693352:end -->
