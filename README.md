@@ -107,4 +107,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 #### **Monday, November 30, 2026**
 <!-- HN:50693352:start -->
 * [50693352](https://news.social-protocols.org/stats?id=50693352) #16 7 points 2 comments -> [The BBC and the Myth of Impartiality](https://insights.mediaintegrity.center/p/the-bbc-and-the-myth-of-impartiality)<!-- HN:50693352:end --><!-- HN:50692564:start -->
-* [50692564](https://news.social-protocols.org/stats?id=50692564) #5 274 points 160 comments -> [MIT cryptography workshop had a panel on "Understanding the Anthropic results"](https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3)<!-- HN:50692564:end -->
+* [50692564](https://news.social-protocols.org/stats?id=50692564) #5 274 points 160 comments -> [MIT cryptography workshop had a panel on "Understanding the Anthropic results"](https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3)<!-- HN:50692564:end --><!-- HN:50699176:start -->
+* [50699176](https://news.social-protocols.org/stats?id=50699176) #5 50 points 13 comments -> [AI is Now Smarter than Me](https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html)<!-- HN:50699176:end -->
