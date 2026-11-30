@@ -91,8 +91,7 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [50670517](https://news.social-protocols.org/stats?id=50670517) #11 7 points 4 comments -> [I'm a watchmaker and I accidentally made a software factory](https://opentimegrapher.org/blog/2026-11-27-coordinators-chair-1/)<!-- HN:50670517:end --><!-- HN:50672734:start -->
 * [50672734](https://news.social-protocols.org/stats?id=50672734) #25 9 points 0 comments -> [Documents expose Israel's state-funded propaganda network](https://www.972mag.com/voices-of-israel-documents-propaganda-network/)<!-- HN:50672734:end -->
 #### **Saturday, November 28, 2026**
-<!-- HN:50672829:start -->
-* [50672829](https://news.social-protocols.org/stats?id=50672829) #22 14 points 5 comments -> [Painting 1990s anime scenes in Python](https://www.fofr.ai/greenhouse-after-the-typhoon)<!-- HN:50672829:end --><!-- HN:50676532:start -->
+<!-- HN:50676532:start -->
 * [50676532](https://news.social-protocols.org/stats?id=50676532) #5 5 points 0 comments -> [No perfect way to find the love of your life](https://yappings.mikeluu.xyz/blogs/the-perfect-partner)<!-- HN:50676532:end --><!-- HN:50677014:start -->
 * [50677014](https://news.social-protocols.org/stats?id=50677014) #18 13 points 4 comments -> [AnthropicAI posted a fraudulent proof of RH](https://twitter.com/QualiaQuanta/status/2126158001035768256)<!-- HN:50677014:end --><!-- HN:50676517:start -->
 * [50676517](https://news.social-protocols.org/stats?id=50676517) #27 6 points 4 comments -> [Nations Must Die](https://marvindanig.com/blog/nations-must-die/)<!-- HN:50676517:end --><!-- HN:50679459:start -->
