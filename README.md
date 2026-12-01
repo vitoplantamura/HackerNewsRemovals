@@ -98,3 +98,6 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [50703719](https://news.social-protocols.org/stats?id=50703719) #2 145 points 1 comments -> [Now It Can Be Told](https://scottaaronson.blog/?p=10405)<!-- HN:50703719:end --><!-- HN:50704044:start -->
 * [50704044](https://news.social-protocols.org/stats?id=50704044) #18 43 points 1 comments -> [Anthropic to announce it cracked quantum-resistant ML-KEM encryption](https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers)<!-- HN:50704044:end --><!-- HN:50704996:start -->
 * [50704996](https://news.social-protocols.org/stats?id=50704996) #13 152 points 38 comments -> [Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal](https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal)<!-- HN:50704996:end -->
+#### **Tuesday, December 1, 2026**
+<!-- HN:50712711:start -->
+* [50712711](https://news.social-protocols.org/stats?id=50712711) #5 13 points 1 comments -> [Get in losers, we're building AI](https://geohot.github.io//blog/jekyll/update/2026/12/01/get-in-losers-were-building-ai.html)<!-- HN:50712711:end -->
