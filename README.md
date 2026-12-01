@@ -100,4 +100,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [50704996](https://news.social-protocols.org/stats?id=50704996) #13 152 points 38 comments -> [Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal](https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal)<!-- HN:50704996:end -->
 #### **Tuesday, December 1, 2026**
 <!-- HN:50712711:start -->
-* [50712711](https://news.social-protocols.org/stats?id=50712711) #5 13 points 1 comments -> [Get in losers, we're building AI](https://geohot.github.io//blog/jekyll/update/2026/12/01/get-in-losers-were-building-ai.html)<!-- HN:50712711:end -->
+* [50712711](https://news.social-protocols.org/stats?id=50712711) #5 13 points 1 comments -> [Get in losers, we're building AI](https://geohot.github.io//blog/jekyll/update/2026/12/01/get-in-losers-were-building-ai.html)<!-- HN:50712711:end --><!-- HN:50712458:start -->
+* [50712458](https://news.social-protocols.org/stats?id=50712458) #7 22 points 9 comments -> [It seems a Gemini ban might not be limited to just Gemini](https://flaviocopes.com/google-ai-account-bans/)<!-- HN:50712458:end -->
