@@ -43,23 +43,6 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 
 **NOTE**: always check whether a Story is a duplicate or not: this is a very reasonable reason for removal and unfortunately I have no way of automatically determining it in the service!
 
-#### **Tuesday, November 24, 2026**
-<!-- HN:50623166:start -->
-* [50623166](https://news.social-protocols.org/stats?id=50623166) #24 6 points 2 comments -> [Zero data retention with Enterprise Frontier Safeguards is now in beta](https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards)<!-- HN:50623166:end --><!-- HN:50622769:start -->
-* [50622769](https://news.social-protocols.org/stats?id=50622769) #1 129 points 36 comments -> [New York Bans Subscription and Post-Purchase Fees on Cars](https://wgna.com/car-bill-extra-fees/)<!-- HN:50622769:end --><!-- HN:50623175:start -->
-* [50623175](https://news.social-protocols.org/stats?id=50623175) #30 9 points 0 comments -> [Show HN: Juncts, one DM inbox for five apps that Claude and ChatGPT can work in](https://juncts.com/app?demo=1&utm_source=hackernews&utm_medium=launch&utm_campaign=launch-nov26)<!-- HN:50623175:end --><!-- HN:50623812:start -->
-* [50623812](https://news.social-protocols.org/stats?id=50623812) #24 4 points 2 comments -> [Online Backrooms](https://onlinebackrooms.com/)<!-- HN:50623812:end --><!-- HN:50624929:start -->
-* [50624929](https://news.social-protocols.org/stats?id=50624929) #2 22 points 5 comments -> [VP ≠ VNP over Every Field [pdf]](https://github.com/anthropics/formal-math/blob/vp-vnp/vp-vnp/paper.pdf)<!-- HN:50624929:end --><!-- HN:50593006:start -->
-* [50593006](https://news.social-protocols.org/stats?id=50593006) #29 34 points 13 comments -> [Ride the SQL curve from basics to mastery](https://sqlride.com/)<!-- HN:50593006:end --><!-- HN:50626012:start -->
-* [50626012](https://news.social-protocols.org/stats?id=50626012) #17 18 points 8 comments -> [Google Chrome dev team declares bug report bankruptcy](https://blog.plover.com/2026/11/18/#bug-reports)<!-- HN:50626012:end --><!-- HN:50626578:start -->
-* [50626578](https://news.social-protocols.org/stats?id=50626578) #15 433 points 248 comments -> [Investigation of Polymarket Insider Trading on the Reinstatement of Jensen Huang](https://deucalionn.vercel.app/polymarket-delit-initie-jensen-huang-nvidia/)<!-- HN:50626578:end --><!-- HN:50629289:start -->
-* [50629289](https://news.social-protocols.org/stats?id=50629289) #21 9 points 2 comments -> [Ladybird Is Freakin' Awesome](https://dbushell.com/2026/11/24/ladybird-is-freakin-awesome/)<!-- HN:50629289:end --><!-- HN:50629413:start -->
-* [50629413](https://news.social-protocols.org/stats?id=50629413) #15 18 points 1 comments -> [Anthropic falls below $83 IPO price in Swift reversal after record listing](https://www.reuters.com/business/anthropic-breaks-below-83-ipo-price-debut-rally-unravels-2026-11-24/)<!-- HN:50629413:end --><!-- HN:50631647:start -->
-* [50631647](https://news.social-protocols.org/stats?id=50631647) #27 -> [Enron Employees Give Kenneth Lay a Standing Ovation Upon His Return as CEO](https://daringfireball.net/linked/2026/11/24/enron-ovation-1991)<!-- HN:50631647:end --><!-- HN:50630122:start -->
-* [50630122](https://news.social-protocols.org/stats?id=50630122) #28 -> [Millions of bitcoin are probably lost for good. Almost none can be proved gone](https://blog.everstrike.io/lost-bitcoin/)<!-- HN:50630122:end --><!-- HN:50631900:start -->
-* [50631900](https://news.social-protocols.org/stats?id=50631900) #16 12 points 15 comments -> [AstridVPN: A VPN that doesn't know who you are](https://astridvpn.com/)<!-- HN:50631900:end --><!-- HN:50632804:start -->
-* [50632804](https://news.social-protocols.org/stats?id=50632804) #22 6 points 0 comments -> [Iran's quest for its own Monroe Doctrine](https://engelsbergideas.com/notebook/irans-quest-for-its-own-monroe-doctrine/)<!-- HN:50632804:end --><!-- HN:50635941:start -->
-* [50635941](https://news.social-protocols.org/stats?id=50635941) #16 26 points 18 comments -> [Jensen Huang Spy Story Is a Hoax](https://www.kenklippenstein.com/p/jensen-huang-spy-story-is-a-hoax)<!-- HN:50635941:end -->
 #### **Wednesday, November 25, 2026**
 <!-- HN:50638811:start -->
 * [50638811](https://news.social-protocols.org/stats?id=50638811) #16 8 points 2 comments -> [Invisible Wave Hits California, Oregon and Canada as Towns Evacuate](https://www.abovethenormnews.com/2026/11/24/king-tides-california/)<!-- HN:50638811:end --><!-- HN:50638523:start -->
