@@ -101,4 +101,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 #### **Tuesday, December 1, 2026**
 <!-- HN:50712711:start -->
 * [50712711](https://news.social-protocols.org/stats?id=50712711) #5 13 points 1 comments -> [Get in losers, we're building AI](https://geohot.github.io//blog/jekyll/update/2026/12/01/get-in-losers-were-building-ai.html)<!-- HN:50712711:end --><!-- HN:50714755:start -->
-* [50714755](https://news.social-protocols.org/stats?id=50714755) #19 12 points 2 comments -> [Israeli Extremists Attack 2 Palestinian Churches in West Bank](https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html)<!-- HN:50714755:end -->
+* [50714755](https://news.social-protocols.org/stats?id=50714755) #19 12 points 2 comments -> [Israeli Extremists Attack 2 Palestinian Churches in West Bank](https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html)<!-- HN:50714755:end --><!-- HN:50718464:start -->
+* [50718464](https://news.social-protocols.org/stats?id=50718464) #13 271 points 65 comments -> [Michael Caine Has Died](https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html)<!-- HN:50718464:end -->
