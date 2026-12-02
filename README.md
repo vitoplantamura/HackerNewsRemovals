@@ -100,4 +100,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 #### **Wednesday, December 2, 2026**
 <!-- HN:50669613:start -->
 * [50669613](https://news.social-protocols.org/stats?id=50669613) #30 10 points 2 comments -> [Microcontrôland: Fictional country in Europe, simulated by 7 ESP32-S3 computers](https://www.microcontroland.org/en/projet.html)<!-- HN:50669613:end --><!-- HN:50724820:start -->
-* [50724820](https://news.social-protocols.org/stats?id=50724820) #11 92 points 69 comments -> [Cognitive Surrender – Addyosmani.com](https://addyosmani.com/blog/cognitive-surrender/)<!-- HN:50724820:end -->
+* [50724820](https://news.social-protocols.org/stats?id=50724820) #11 92 points 69 comments -> [Cognitive Surrender – Addyosmani.com](https://addyosmani.com/blog/cognitive-surrender/)<!-- HN:50724820:end --><!-- HN:50727349:start -->
+* [50727349](https://news.social-protocols.org/stats?id=50727349) #3 31 points 33 comments -> [I'm tired of being around smokers – Xetera](https://xetera.dev/article/tired-of-smokers)<!-- HN:50727349:end -->
