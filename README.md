@@ -99,4 +99,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [50722372](https://news.social-protocols.org/stats?id=50722372) #2 244 points 1 comments -> [Warren Buffett has Died](https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676)<!-- HN:50722372:end -->
 #### **Wednesday, December 2, 2026**
 <!-- HN:50669613:start -->
-* [50669613](https://news.social-protocols.org/stats?id=50669613) #30 10 points 2 comments -> [Microcontrôland: Fictional country in Europe, simulated by 7 ESP32-S3 computers](https://www.microcontroland.org/en/projet.html)<!-- HN:50669613:end -->
+* [50669613](https://news.social-protocols.org/stats?id=50669613) #30 10 points 2 comments -> [Microcontrôland: Fictional country in Europe, simulated by 7 ESP32-S3 computers](https://www.microcontroland.org/en/projet.html)<!-- HN:50669613:end --><!-- HN:50724820:start -->
+* [50724820](https://news.social-protocols.org/stats?id=50724820) #11 92 points 69 comments -> [Cognitive Surrender – Addyosmani.com](https://addyosmani.com/blog/cognitive-surrender/)<!-- HN:50724820:end -->
