@@ -275,3 +275,13 @@
 * [50631900](https://news.ycombinator.com/item?id=50631900) #16 12 points 15 comments -> [AstridVPN: A VPN that doesn't know who you are](https://astridvpn.com/)<!-- HN:50631900:end --><!-- HN:50632804:start -->
 * [50632804](https://news.ycombinator.com/item?id=50632804) #22 6 points 0 comments -> [Iran's quest for its own Monroe Doctrine](https://engelsbergideas.com/notebook/irans-quest-for-its-own-monroe-doctrine/)<!-- HN:50632804:end --><!-- HN:50635941:start -->
 * [50635941](https://news.ycombinator.com/item?id=50635941) #16 26 points 18 comments -> [Jensen Huang Spy Story Is a Hoax](https://www.kenklippenstein.com/p/jensen-huang-spy-story-is-a-hoax)<!-- HN:50635941:end -->
+#### **Wednesday, November 25, 2026**
+<!-- HN:50638811:start -->
+* [50638811](https://news.ycombinator.com/item?id=50638811) #16 8 points 2 comments -> [Invisible Wave Hits California, Oregon and Canada as Towns Evacuate](https://www.abovethenormnews.com/2026/11/24/king-tides-california/)<!-- HN:50638811:end --><!-- HN:50638523:start -->
+* [50638523](https://news.ycombinator.com/item?id=50638523) #29 21 points 4 comments -> [Show HN: U.S. Interstate Weather](https://www.interstateweather.com/)<!-- HN:50638523:end --><!-- HN:50608973:start -->
+* [50608973](https://news.ycombinator.com/item?id=50608973) #11 9 points 6 comments -> [Why Airlines Accept A321XLR's Heavier Takeoff Weight on Flights Shorter &lt; 1 Hour](https://simpleflying.com/airlines-accept-airbus-a321xlr-heavier-101-tonne-maximum-takeoff-weight-flights-shorter-hour/)<!-- HN:50608973:end --><!-- HN:50640746:start -->
+* [50640746](https://news.ycombinator.com/item?id=50640746) #17 36 points 8 comments -> [The Riemann Hypothesis Proof as a Mediaeval Fantasy RPG Map](https://marioschlosser.org/riemann/)<!-- HN:50640746:end --><!-- HN:50641836:start -->
+* [50641836](https://news.ycombinator.com/item?id=50641836) #2 -> [SSH Is the Most Underrated Platform in Tech](https://milkcrunch.com/ssh-is-a-platform/)<!-- HN:50641836:end --><!-- HN:50644162:start -->
+* [50644162](https://news.ycombinator.com/item?id=50644162) #9 30 points 8 comments -> [Anthropic migrated Messages API to Rust with no Rust developers](https://www.anthropic.com/research/migrating-api-to-rust)<!-- HN:50644162:end --><!-- HN:50646781:start -->
+* [50646781](https://news.ycombinator.com/item?id=50646781) #11 9 points 2 comments -> [Invalidity of the Alpoge Proposed Proof of the Riemann Hypothesis](https://philpapers.org/rec/NIEIOT-2)<!-- HN:50646781:end --><!-- HN:50647895:start -->
+* [50647895](https://news.ycombinator.com/item?id=50647895) #9 9 points 1 comments -> [Invalidity of the Alpoge Proposed Proof of the Riemann Hypothesis](https://philpapers.org/rec/NIEIOT-2)<!-- HN:50647895:end -->

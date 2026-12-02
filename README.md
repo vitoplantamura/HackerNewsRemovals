@@ -43,16 +43,6 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 
 **NOTE**: always check whether a Story is a duplicate or not: this is a very reasonable reason for removal and unfortunately I have no way of automatically determining it in the service!
 
-#### **Wednesday, November 25, 2026**
-<!-- HN:50638811:start -->
-* [50638811](https://news.social-protocols.org/stats?id=50638811) #16 8 points 2 comments -> [Invisible Wave Hits California, Oregon and Canada as Towns Evacuate](https://www.abovethenormnews.com/2026/11/24/king-tides-california/)<!-- HN:50638811:end --><!-- HN:50638523:start -->
-* [50638523](https://news.social-protocols.org/stats?id=50638523) #29 21 points 4 comments -> [Show HN: U.S. Interstate Weather](https://www.interstateweather.com/)<!-- HN:50638523:end --><!-- HN:50608973:start -->
-* [50608973](https://news.social-protocols.org/stats?id=50608973) #11 9 points 6 comments -> [Why Airlines Accept A321XLR's Heavier Takeoff Weight on Flights Shorter &lt; 1 Hour](https://simpleflying.com/airlines-accept-airbus-a321xlr-heavier-101-tonne-maximum-takeoff-weight-flights-shorter-hour/)<!-- HN:50608973:end --><!-- HN:50640746:start -->
-* [50640746](https://news.social-protocols.org/stats?id=50640746) #17 36 points 8 comments -> [The Riemann Hypothesis Proof as a Mediaeval Fantasy RPG Map](https://marioschlosser.org/riemann/)<!-- HN:50640746:end --><!-- HN:50641836:start -->
-* [50641836](https://news.social-protocols.org/stats?id=50641836) #2 -> [SSH Is the Most Underrated Platform in Tech](https://milkcrunch.com/ssh-is-a-platform/)<!-- HN:50641836:end --><!-- HN:50644162:start -->
-* [50644162](https://news.social-protocols.org/stats?id=50644162) #9 30 points 8 comments -> [Anthropic migrated Messages API to Rust with no Rust developers](https://www.anthropic.com/research/migrating-api-to-rust)<!-- HN:50644162:end --><!-- HN:50646781:start -->
-* [50646781](https://news.social-protocols.org/stats?id=50646781) #11 9 points 2 comments -> [Invalidity of the Alpoge Proposed Proof of the Riemann Hypothesis](https://philpapers.org/rec/NIEIOT-2)<!-- HN:50646781:end --><!-- HN:50647895:start -->
-* [50647895](https://news.social-protocols.org/stats?id=50647895) #9 9 points 1 comments -> [Invalidity of the Alpoge Proposed Proof of the Riemann Hypothesis](https://philpapers.org/rec/NIEIOT-2)<!-- HN:50647895:end -->
 #### **Thursday, November 26, 2026**
 <!-- HN:50615059:start -->
 * [50615059](https://news.social-protocols.org/stats?id=50615059) #18 20 points 5 comments -> [Who is in charge of Britain's web addresses?](https://medium.com/@jharbourne/who-is-in-charge-of-britains-web-addresses-6efc797bc133)<!-- HN:50615059:end --><!-- HN:50654354:start -->
