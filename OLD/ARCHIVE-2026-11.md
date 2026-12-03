@@ -285,3 +285,9 @@
 * [50644162](https://news.ycombinator.com/item?id=50644162) #9 30 points 8 comments -> [Anthropic migrated Messages API to Rust with no Rust developers](https://www.anthropic.com/research/migrating-api-to-rust)<!-- HN:50644162:end --><!-- HN:50646781:start -->
 * [50646781](https://news.ycombinator.com/item?id=50646781) #11 9 points 2 comments -> [Invalidity of the Alpoge Proposed Proof of the Riemann Hypothesis](https://philpapers.org/rec/NIEIOT-2)<!-- HN:50646781:end --><!-- HN:50647895:start -->
 * [50647895](https://news.ycombinator.com/item?id=50647895) #9 9 points 1 comments -> [Invalidity of the Alpoge Proposed Proof of the Riemann Hypothesis](https://philpapers.org/rec/NIEIOT-2)<!-- HN:50647895:end -->
+#### **Thursday, November 26, 2026**
+<!-- HN:50615059:start -->
+* [50615059](https://news.ycombinator.com/item?id=50615059) #18 20 points 5 comments -> [Who is in charge of Britain's web addresses?](https://medium.com/@jharbourne/who-is-in-charge-of-britains-web-addresses-6efc797bc133)<!-- HN:50615059:end --><!-- HN:50654354:start -->
+* [50654354](https://news.ycombinator.com/item?id=50654354) #4 7 points 3 comments -> [Samsung TV has 650 free channels behind one button most owners never press](https://www.makeuseof.com/samsung-tv-plus/)<!-- HN:50654354:end --><!-- HN:50654863:start -->
+* [50654863](https://news.ycombinator.com/item?id=50654863) #7 3 points 1 comments -> [What broke in 27 days of running a team of AI agents on real work](https://ethanflow.com/writing/what-broke-ai-agent-team/)<!-- HN:50654863:end --><!-- HN:50654669:start -->
+* [50654669](https://news.ycombinator.com/item?id=50654669) #30 3 points 0 comments -> [What if everyone had a wealth manager?](https://christian-tonny.dev/money)<!-- HN:50654669:end -->
