@@ -101,4 +101,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 #### **Thursday, December 3, 2026**
 <!-- HN:50740384:start -->
 * [50740384](https://news.social-protocols.org/stats?id=50740384) #7 7 points 1 comments -> [Huawei 5G Wins Connectivity Solution of the Year at Africa Tech Festival](https://www.huawei.com/en/news/2026/11/atf-connectivity-solution-award)<!-- HN:50740384:end --><!-- HN:50751895:start -->
-* [50751895](https://news.social-protocols.org/stats?id=50751895) #11 8 points 1 comments -> [Bare-metal C LLM engine for a 2006 PS3 (150.7 tok/s, 137x llama.cpp)](https://github.com/veniallc/cell-llm)<!-- HN:50751895:end -->
+* [50751895](https://news.social-protocols.org/stats?id=50751895) #11 8 points 1 comments -> [Bare-metal C LLM engine for a 2006 PS3 (150.7 tok/s, 137x llama.cpp)](https://github.com/veniallc/cell-llm)<!-- HN:50751895:end --><!-- HN:50749455:start -->
+* [50749455](https://news.social-protocols.org/stats?id=50749455) #25 56 points 5 comments -> [Rex is now publicly available](https://www.superlogical.com/rex)<!-- HN:50749455:end -->
