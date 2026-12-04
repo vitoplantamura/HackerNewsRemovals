@@ -43,20 +43,6 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 
 **NOTE**: always check whether a Story is a duplicate or not: this is a very reasonable reason for removal and unfortunately I have no way of automatically determining it in the service!
 
-#### **Friday, November 27, 2026**
-<!-- HN:50662217:start -->
-* [50662217](https://news.social-protocols.org/stats?id=50662217) #8 9 points 1 comments -> [Show HN: Sqrin – A better screen share for Mac](https://sqrin.app)<!-- HN:50662217:end --><!-- HN:50662153:start -->
-* [50662153](https://news.social-protocols.org/stats?id=50662153) #8 24 points 9 comments -> [New AI research suggests AI bubble bursting and to expect major market collapse](https://www.london.edu/think/ai-bubble-about-to-burst)<!-- HN:50662153:end --><!-- HN:50664885:start -->
-* [50664885](https://news.social-protocols.org/stats?id=50664885) #14 34 points 40 comments -> ['Cyber incident' forces UK Gov to take some services offline](https://www.bbc.co.uk/news/live/c6rrg94lgjrjt)<!-- HN:50664885:end --><!-- HN:50667025:start -->
-* [50667025](https://news.social-protocols.org/stats?id=50667025) #21 11 points 5 comments -> [Weird Little Guys of FOSS (a.k.a. the Fourth Reich of FOSS)](https://drewdevault.com/weird-guys/)<!-- HN:50667025:end --><!-- HN:50667970:start -->
-* [50667970](https://news.social-protocols.org/stats?id=50667970) #7 14 points 2 comments -> [Grand Theft GTA](https://grandtheftgta.com/)<!-- HN:50667970:end --><!-- HN:50668828:start -->
-* [50668828](https://news.social-protocols.org/stats?id=50668828) #26 6 points 9 comments -> [Nvidia CEO's comeback fuels debate on misogyny or impunity for rich and powerful](https://www.pbs.org/newshour/nation/nvidia-ceos-comeback-fuels-debate-over-misogyny-and-impunity-for-the-rich-and-powerful)<!-- HN:50668828:end --><!-- HN:50669137:start -->
-* [50669137](https://news.social-protocols.org/stats?id=50669137) #22 26 points 2 comments -> [Why is Hacker News like that?](https://drewdevault.com/blog/Why-is-HN-like-that/#)<!-- HN:50669137:end --><!-- HN:50666487:start -->
-* [50666487](https://news.social-protocols.org/stats?id=50666487) #30 58 points 22 comments -> [She Reported Her Sexual Assault. The Marine Corps Kicked Her Out](https://thewarhorse.org/marine-corps-administrative-separation-after-sexual-assault/)<!-- HN:50666487:end --><!-- HN:50669280:start -->
-* [50669280](https://news.social-protocols.org/stats?id=50669280) #21 24 points 41 comments -> [France Slips into Recession as Exports Sag](https://www.wsj.com/world/europe/french-economy-slips-into-recession-as-exports-sag-47e934c5)<!-- HN:50669280:end --><!-- HN:50667744:start -->
-* [50667744](https://news.social-protocols.org/stats?id=50667744) #5 163 points 66 comments -> [GPT 6.2 Astra Solves a Historical Mystery](https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical)<!-- HN:50667744:end --><!-- HN:50670517:start -->
-* [50670517](https://news.social-protocols.org/stats?id=50670517) #11 7 points 4 comments -> [I'm a watchmaker and I accidentally made a software factory](https://opentimegrapher.org/blog/2026-11-27-coordinators-chair-1/)<!-- HN:50670517:end --><!-- HN:50672734:start -->
-* [50672734](https://news.social-protocols.org/stats?id=50672734) #25 9 points 0 comments -> [Documents expose Israel's state-funded propaganda network](https://www.972mag.com/voices-of-israel-documents-propaganda-network/)<!-- HN:50672734:end -->
 #### **Saturday, November 28, 2026**
 <!-- HN:50676532:start -->
 * [50676532](https://news.social-protocols.org/stats?id=50676532) #5 5 points 0 comments -> [No perfect way to find the love of your life](https://yappings.mikeluu.xyz/blogs/the-perfect-partner)<!-- HN:50676532:end --><!-- HN:50677014:start -->
