@@ -92,4 +92,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 #### **Friday, December 4, 2026**
 <!-- HN:50754395:start -->
 * [50754395](https://news.social-protocols.org/stats?id=50754395) #21 10 points 4 comments -> [Chicago Restaurant Staff Expel Nick Fuentes and Throw Raw Beef](https://demokratis.co.id/en/fuentes-expelled-chicago-restaurant)<!-- HN:50754395:end --><!-- HN:50755775:start -->
-* [50755775](https://news.social-protocols.org/stats?id=50755775) #6 30 points 1 comments -> [Qwen4 35B A3B – Artificial Analysis](https://artificialanalysis.ai/models/qwen4-35b-a3b)<!-- HN:50755775:end -->
+* [50755775](https://news.social-protocols.org/stats?id=50755775) #6 30 points 1 comments -> [Qwen4 35B A3B – Artificial Analysis](https://artificialanalysis.ai/models/qwen4-35b-a3b)<!-- HN:50755775:end --><!-- HN:50765213:start -->
+* [50765213](https://news.social-protocols.org/stats?id=50765213) #12 12 points 2 comments -> [Rust is being rewritten in C#](https://rust.facepunch.com/news/skin-deep#RustEngine)<!-- HN:50765213:end -->
