@@ -92,4 +92,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 #### **Friday, December 4, 2026**
 <!-- HN:50754395:start -->
 * [50754395](https://news.social-protocols.org/stats?id=50754395) #21 10 points 4 comments -> [Chicago Restaurant Staff Expel Nick Fuentes and Throw Raw Beef](https://demokratis.co.id/en/fuentes-expelled-chicago-restaurant)<!-- HN:50754395:end --><!-- HN:50755775:start -->
-* [50755775](https://news.social-protocols.org/stats?id=50755775) #6 30 points 1 comments -> [Qwen4 35B A3B – Artificial Analysis](https://artificialanalysis.ai/models/qwen4-35b-a3b)<!-- HN:50755775:end -->
+* [50755775](https://news.social-protocols.org/stats?id=50755775) #6 30 points 1 comments -> [Qwen4 35B A3B – Artificial Analysis](https://artificialanalysis.ai/models/qwen4-35b-a3b)<!-- HN:50755775:end --><!-- HN:50766590:start -->
+* [50766590](https://news.social-protocols.org/stats?id=50766590) #28 3 points 0 comments -> [OpenAI solved a huge problem in computer science and didn't even notice](https://aitechnews.digital/story/openai-solved-a-huge-problem-in-computer-science-and-didn-t-even-notice-e79d819d6915/)<!-- HN:50766590:end -->
