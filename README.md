@@ -91,4 +91,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [50749455](https://news.social-protocols.org/stats?id=50749455) #25 56 points 5 comments -> [Rex is now publicly available](https://www.superlogical.com/rex)<!-- HN:50749455:end -->
 #### **Friday, December 4, 2026**
 <!-- HN:50754395:start -->
-* [50754395](https://news.social-protocols.org/stats?id=50754395) #21 10 points 4 comments -> [Chicago Restaurant Staff Expel Nick Fuentes and Throw Raw Beef](https://demokratis.co.id/en/fuentes-expelled-chicago-restaurant)<!-- HN:50754395:end -->
+* [50754395](https://news.social-protocols.org/stats?id=50754395) #21 10 points 4 comments -> [Chicago Restaurant Staff Expel Nick Fuentes and Throw Raw Beef](https://demokratis.co.id/en/fuentes-expelled-chicago-restaurant)<!-- HN:50754395:end --><!-- HN:50755775:start -->
+* [50755775](https://news.social-protocols.org/stats?id=50755775) #6 30 points 1 comments -> [Qwen4 35B A3B – Artificial Analysis](https://artificialanalysis.ai/models/qwen4-35b-a3b)<!-- HN:50755775:end -->
