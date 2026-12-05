@@ -305,3 +305,10 @@
 * [50667744](https://news.ycombinator.com/item?id=50667744) #5 163 points 66 comments -> [GPT 6.2 Astra Solves a Historical Mystery](https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical)<!-- HN:50667744:end --><!-- HN:50670517:start -->
 * [50670517](https://news.ycombinator.com/item?id=50670517) #11 7 points 4 comments -> [I'm a watchmaker and I accidentally made a software factory](https://opentimegrapher.org/blog/2026-11-27-coordinators-chair-1/)<!-- HN:50670517:end --><!-- HN:50672734:start -->
 * [50672734](https://news.ycombinator.com/item?id=50672734) #25 9 points 0 comments -> [Documents expose Israel's state-funded propaganda network](https://www.972mag.com/voices-of-israel-documents-propaganda-network/)<!-- HN:50672734:end -->
+#### **Saturday, November 28, 2026**
+<!-- HN:50676532:start -->
+* [50676532](https://news.ycombinator.com/item?id=50676532) #5 5 points 0 comments -> [No perfect way to find the love of your life](https://yappings.mikeluu.xyz/blogs/the-perfect-partner)<!-- HN:50676532:end --><!-- HN:50677014:start -->
+* [50677014](https://news.ycombinator.com/item?id=50677014) #18 13 points 4 comments -> [AnthropicAI posted a fraudulent proof of RH](https://twitter.com/QualiaQuanta/status/2126158001035768256)<!-- HN:50677014:end --><!-- HN:50676517:start -->
+* [50676517](https://news.ycombinator.com/item?id=50676517) #27 6 points 4 comments -> [Nations Must Die](https://marvindanig.com/blog/nations-must-die/)<!-- HN:50676517:end --><!-- HN:50679459:start -->
+* [50679459](https://news.ycombinator.com/item?id=50679459) #9 14 points 8 comments -> [10x faster than Spark on a laptop](https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark)<!-- HN:50679459:end --><!-- HN:50680168:start -->
+* [50680168](https://news.ycombinator.com/item?id=50680168) #1 466 points 114 comments -> [Donald Knuth suspends error bounties due to an influx of AI-generated reports](https://cs.stanford.edu/~knuth/moratorium.html)<!-- HN:50680168:end -->
