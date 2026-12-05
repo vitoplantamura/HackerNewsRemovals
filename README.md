@@ -89,4 +89,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [50766590](https://news.social-protocols.org/stats?id=50766590) #28 3 points 0 comments -> [OpenAI solved a huge problem in computer science and didn't even notice](https://aitechnews.digital/story/openai-solved-a-huge-problem-in-computer-science-and-didn-t-even-notice-e79d819d6915/)<!-- HN:50766590:end -->
 #### **Saturday, December 5, 2026**
 <!-- HN:50769114:start -->
-* [50769114](https://news.social-protocols.org/stats?id=50769114) #6 34 points 14 comments -> [Millennium Prize Problems Update](https://www.claymath.org/news/millennium-prize-problems-update/)<!-- HN:50769114:end -->
+* [50769114](https://news.social-protocols.org/stats?id=50769114) #6 34 points 14 comments -> [Millennium Prize Problems Update](https://www.claymath.org/news/millennium-prize-problems-update/)<!-- HN:50769114:end --><!-- HN:50717056:start -->
+* [50717056](https://news.social-protocols.org/stats?id=50717056) #20 5 points 0 comments -> [Why Pilots Reduce Speed Before Crossing into Oceanic Airspace](https://simpleflying.com/why-pilots-slow-oceanic-crossings/)<!-- HN:50717056:end -->
