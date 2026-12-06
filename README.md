@@ -96,4 +96,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 <!-- HN:50779290:start -->
 * [50779290](https://news.social-protocols.org/stats?id=50779290) #25 7 points 0 comments -> [What one pharmacy owner taught me that 2,400 cold emails couldn't](https://markuprx.com/blog/markuprx-postmortem)<!-- HN:50779290:end --><!-- HN:50779551:start -->
 * [50779551](https://news.social-protocols.org/stats?id=50779551) #13 10 points 0 comments -> [Why did DoorDash Win (2025)?](https://www.danhock.co/p/why-did-doordash-win)<!-- HN:50779551:end --><!-- HN:50756007:start -->
-* [50756007](https://news.social-protocols.org/stats?id=50756007) #21 5 points 0 comments -> [I bought 100 e-ink shelf tags for a project that fell through.Now they're clocks](https://terenceang.com/blog/2026-08-18-hema-esl-clock)<!-- HN:50756007:end -->
+* [50756007](https://news.social-protocols.org/stats?id=50756007) #21 5 points 0 comments -> [I bought 100 e-ink shelf tags for a project that fell through.Now they're clocks](https://terenceang.com/blog/2026-08-18-hema-esl-clock)<!-- HN:50756007:end --><!-- HN:50780266:start -->
+* [50780266](https://news.social-protocols.org/stats?id=50780266) #11 8 points 1 comments -> [Show HN: Bebox – back end in a box, inside a single process](https://bebox.run)<!-- HN:50780266:end -->
