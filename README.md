@@ -43,13 +43,6 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 
 **NOTE**: always check whether a Story is a duplicate or not: this is a very reasonable reason for removal and unfortunately I have no way of automatically determining it in the service!
 
-#### **Sunday, November 29, 2026**
-<!-- HN:50684905:start -->
-* [50684905](https://news.social-protocols.org/stats?id=50684905) #30 6 points 0 comments -> [Show HN: Interactive model benchmarks from routing real development work](https://oreshkin-model-atlas.cybertest.workers.dev/)<!-- HN:50684905:end --><!-- HN:50688802:start -->
-* [50688802](https://news.social-protocols.org/stats?id=50688802) #25 13 points 1 comments -> [A Clear Case of Treason](https://deanblundell.substack.com/p/breaking-iran-used-elon-musks-starlink)<!-- HN:50688802:end --><!-- HN:50689285:start -->
-* [50689285](https://news.social-protocols.org/stats?id=50689285) #26 20 points 11 comments -> [Millions of Children Are Losing Food Stamps](https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html)<!-- HN:50689285:end --><!-- HN:50689943:start -->
-* [50689943](https://news.social-protocols.org/stats?id=50689943) #4 -> [GTA VI Ported to the Browser](https://grandtheftgta.com/)<!-- HN:50689943:end --><!-- HN:50692668:start -->
-* [50692668](https://news.social-protocols.org/stats?id=50692668) #22 11 points 1 comments -> ['Some' Say the New York Times Has a Genocidal Pro-Israel Bias](https://zeteo.com/p/some-say-the-new-york-times-has-a)<!-- HN:50692668:end -->
 #### **Monday, November 30, 2026**
 <!-- HN:50693352:start -->
 * [50693352](https://news.social-protocols.org/stats?id=50693352) #16 7 points 2 comments -> [The BBC and the Myth of Impartiality](https://insights.mediaintegrity.center/p/the-bbc-and-the-myth-of-impartiality)<!-- HN:50693352:end --><!-- HN:50692564:start -->

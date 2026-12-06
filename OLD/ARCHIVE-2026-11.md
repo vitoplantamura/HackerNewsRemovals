@@ -312,3 +312,10 @@
 * [50676517](https://news.ycombinator.com/item?id=50676517) #27 6 points 4 comments -> [Nations Must Die](https://marvindanig.com/blog/nations-must-die/)<!-- HN:50676517:end --><!-- HN:50679459:start -->
 * [50679459](https://news.ycombinator.com/item?id=50679459) #9 14 points 8 comments -> [10x faster than Spark on a laptop](https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark)<!-- HN:50679459:end --><!-- HN:50680168:start -->
 * [50680168](https://news.ycombinator.com/item?id=50680168) #1 466 points 114 comments -> [Donald Knuth suspends error bounties due to an influx of AI-generated reports](https://cs.stanford.edu/~knuth/moratorium.html)<!-- HN:50680168:end -->
+#### **Sunday, November 29, 2026**
+<!-- HN:50684905:start -->
+* [50684905](https://news.ycombinator.com/item?id=50684905) #30 6 points 0 comments -> [Show HN: Interactive model benchmarks from routing real development work](https://oreshkin-model-atlas.cybertest.workers.dev/)<!-- HN:50684905:end --><!-- HN:50688802:start -->
+* [50688802](https://news.ycombinator.com/item?id=50688802) #25 13 points 1 comments -> [A Clear Case of Treason](https://deanblundell.substack.com/p/breaking-iran-used-elon-musks-starlink)<!-- HN:50688802:end --><!-- HN:50689285:start -->
+* [50689285](https://news.ycombinator.com/item?id=50689285) #26 20 points 11 comments -> [Millions of Children Are Losing Food Stamps](https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html)<!-- HN:50689285:end --><!-- HN:50689943:start -->
+* [50689943](https://news.ycombinator.com/item?id=50689943) #4 -> [GTA VI Ported to the Browser](https://grandtheftgta.com/)<!-- HN:50689943:end --><!-- HN:50692668:start -->
+* [50692668](https://news.ycombinator.com/item?id=50692668) #22 11 points 1 comments -> ['Some' Say the New York Times Has a Genocidal Pro-Israel Bias](https://zeteo.com/p/some-say-the-new-york-times-has-a)<!-- HN:50692668:end -->
