@@ -92,3 +92,6 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [50777942](https://news.social-protocols.org/stats?id=50777942) #16 4 points 4 comments -> [My Wi‑Fi was slow 15 feet from the router. Here is what fixed it](https://vigneshx.com/blog/14-fixing-my-home-wifi-with-a-coding-agent/)<!-- HN:50777942:end --><!-- HN:50778088:start -->
 * [50778088](https://news.social-protocols.org/stats?id=50778088) #13 8 points 0 comments -> [Want to test a nice Calendar for iOS en macOS? DailyCal](https://testflight.apple.com/join/ftKEMP6Q)<!-- HN:50778088:end --><!-- HN:50729397:start -->
 * [50729397](https://news.social-protocols.org/stats?id=50729397) #20 6 points 0 comments -> [The Asch Confirmity Experiments](https://en.wikipedia.org/wiki/Asch_conformity_experiments)<!-- HN:50729397:end -->
+#### **Sunday, December 6, 2026**
+<!-- HN:50779290:start -->
+* [50779290](https://news.social-protocols.org/stats?id=50779290) #25 7 points 0 comments -> [What one pharmacy owner taught me that 2,400 cold emails couldn't](https://markuprx.com/blog/markuprx-postmortem)<!-- HN:50779290:end -->
