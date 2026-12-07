@@ -92,4 +92,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [50786147](https://news.social-protocols.org/stats?id=50786147) #25 4 points 0 comments -> [Cities are for people, not cars](https://blauhai.at/articles/cities-are-for-people-not-cars)<!-- HN:50786147:end -->
 #### **Monday, December 7, 2026**
 <!-- HN:50789171:start -->
-* [50789171](https://news.social-protocols.org/stats?id=50789171) #19 11 points 14 comments -> [FyshOS v0.1 – The First Fyne Desktop Distribution Makes a Splash](http://fyne.io/blog/2026/12/06/fyshos-0.1/)<!-- HN:50789171:end -->
+* [50789171](https://news.social-protocols.org/stats?id=50789171) #19 11 points 14 comments -> [FyshOS v0.1 – The First Fyne Desktop Distribution Makes a Splash](http://fyne.io/blog/2026/12/06/fyshos-0.1/)<!-- HN:50789171:end --><!-- HN:50789720:start -->
+* [50789720](https://news.social-protocols.org/stats?id=50789720) #12 5 points 0 comments -> [How is this not a war](https://ai-watch.live/event/hk-water-supplies-department-e-application-breach)<!-- HN:50789720:end -->
