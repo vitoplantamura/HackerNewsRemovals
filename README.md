@@ -43,17 +43,6 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 
 **NOTE**: always check whether a Story is a duplicate or not: this is a very reasonable reason for removal and unfortunately I have no way of automatically determining it in the service!
 
-#### **Monday, November 30, 2026**
-<!-- HN:50693352:start -->
-* [50693352](https://news.social-protocols.org/stats?id=50693352) #16 7 points 2 comments -> [The BBC and the Myth of Impartiality](https://insights.mediaintegrity.center/p/the-bbc-and-the-myth-of-impartiality)<!-- HN:50693352:end --><!-- HN:50692564:start -->
-* [50692564](https://news.social-protocols.org/stats?id=50692564) #5 274 points 160 comments -> [MIT cryptography workshop had a panel on "Understanding the Anthropic results"](https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3)<!-- HN:50692564:end --><!-- HN:50699285:start -->
-* [50699285](https://news.social-protocols.org/stats?id=50699285) #17 24 points 8 comments -> [Show HN: gh-stats – one self-hostable SVG card for a GitHub profile README](https://gh-stats.com/)<!-- HN:50699285:end --><!-- HN:50700582:start -->
-* [50700582](https://news.social-protocols.org/stats?id=50700582) #7 195 points 179 comments -> [Jensen Huang's Return Is a Disgrace to the Tech Industry](https://nelson.cloud/jensen-huangs-return-is-a-disgrace-to-the-tech-industry/)<!-- HN:50700582:end --><!-- HN:50701963:start -->
-* [50701963](https://news.social-protocols.org/stats?id=50701963) #4 23 points 43 comments -> [Americans Don't Like Being Told What to Think](https://www.wakeuptopolitics.com/p/americans-dont-like-being-told-what)<!-- HN:50701963:end --><!-- HN:50699325:start -->
-* [50699325](https://news.social-protocols.org/stats?id=50699325) #15 40 points 40 comments -> [Ready Soldier One: Video Game Incentives and Law of Armed Conflict Compliance](https://lieber.westpoint.edu/ready-soldier-one-video-game-incentives-law-armed-conflict-compliance/)<!-- HN:50699325:end --><!-- HN:50703719:start -->
-* [50703719](https://news.social-protocols.org/stats?id=50703719) #2 145 points 1 comments -> [Now It Can Be Told](https://scottaaronson.blog/?p=10405)<!-- HN:50703719:end --><!-- HN:50704044:start -->
-* [50704044](https://news.social-protocols.org/stats?id=50704044) #18 43 points 1 comments -> [Anthropic to announce it cracked quantum-resistant ML-KEM encryption](https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers)<!-- HN:50704044:end --><!-- HN:50704996:start -->
-* [50704996](https://news.social-protocols.org/stats?id=50704996) #13 152 points 38 comments -> [Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal](https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal)<!-- HN:50704996:end -->
 #### **Tuesday, December 1, 2026**
 <!-- HN:50712711:start -->
 * [50712711](https://news.social-protocols.org/stats?id=50712711) #5 13 points 1 comments -> [Get in losers, we're building AI](https://geohot.github.io//blog/jekyll/update/2026/12/01/get-in-losers-were-building-ai.html)<!-- HN:50712711:end --><!-- HN:50714755:start -->
