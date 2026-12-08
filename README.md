@@ -87,3 +87,6 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [50789720](https://news.social-protocols.org/stats?id=50789720) #12 5 points 0 comments -> [How is this not a war](https://ai-watch.live/event/hk-water-supplies-department-e-application-breach)<!-- HN:50789720:end --><!-- HN:50794338:start -->
 * [50794338](https://news.social-protocols.org/stats?id=50794338) #30 164 points 128 comments -> [Tesla, SpaceX Call Off Merger Talks](https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV)<!-- HN:50794338:end --><!-- HN:50801596:start -->
 * [50801596](https://news.social-protocols.org/stats?id=50801596) #27 6 points 0 comments -> [Boob.horse](https://boob.horse/)<!-- HN:50801596:end -->
+#### **Tuesday, December 8, 2026**
+<!-- HN:50804112:start -->
+* [50804112](https://news.social-protocols.org/stats?id=50804112) #12 13 points 3 comments -> [Alpöge Claims Claude Helped Prove the Abc Conjecture: Claimed vs. Verified](https://explainx.ai/blog/levent-alpoge-abc-conjecture-vojta-claude-lean-statements-only-claimed-vs-verified-december-2026)<!-- HN:50804112:end -->
