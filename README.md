@@ -92,4 +92,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [50815150](https://news.social-protocols.org/stats?id=50815150) #11 9 points 4 comments -> [You-Must-Not-Be-in-My-Tribe Disease](https://asopposedtowhat.com/posts/you-must-not-be-in-my-tribe-disease/)<!-- HN:50815150:end -->
 #### **Wednesday, December 9, 2026**
 <!-- HN:50818115:start -->
-* [50818115](https://news.social-protocols.org/stats?id=50818115) #24 40 points 40 comments -> [Apple launches iPhone which can be restricted remotely for missed payments](https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/)<!-- HN:50818115:end -->
+* [50818115](https://news.social-protocols.org/stats?id=50818115) #24 40 points 40 comments -> [Apple launches iPhone which can be restricted remotely for missed payments](https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/)<!-- HN:50818115:end --><!-- HN:50822139:start -->
+* [50822139](https://news.social-protocols.org/stats?id=50822139) #2 26 points 14 comments -> [Looks Like the Intelligence Explosion Will Happen in 2027 After All](https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion)<!-- HN:50822139:end -->
