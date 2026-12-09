@@ -7,3 +7,10 @@
 * [50718454](https://news.ycombinator.com/item?id=50718454) #13 76 points 12 comments -> [Amazon Ergo](https://huggingface.co/collections/Amazon-FMR/amazon-ergo)<!-- HN:50718454:end --><!-- HN:50714945:start -->
 * [50714945](https://news.ycombinator.com/item?id=50714945) #1 737 points 2 comments -> [Advent of Code 2026](https://adventofcode.com/2026)<!-- HN:50714945:end --><!-- HN:50722372:start -->
 * [50722372](https://news.ycombinator.com/item?id=50722372) #2 244 points 1 comments -> [Warren Buffett has Died](https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676)<!-- HN:50722372:end -->
+#### **Wednesday, December 2, 2026**
+<!-- HN:50669613:start -->
+* [50669613](https://news.ycombinator.com/item?id=50669613) #30 10 points 2 comments -> [Microcontrôland: Fictional country in Europe, simulated by 7 ESP32-S3 computers](https://www.microcontroland.org/en/projet.html)<!-- HN:50669613:end --><!-- HN:50724820:start -->
+* [50724820](https://news.ycombinator.com/item?id=50724820) #11 92 points 69 comments -> [Cognitive Surrender – Addyosmani.com](https://addyosmani.com/blog/cognitive-surrender/)<!-- HN:50724820:end --><!-- HN:50727349:start -->
+* [50727349](https://news.ycombinator.com/item?id=50727349) #3 31 points 33 comments -> [I'm tired of being around smokers – Xetera](https://xetera.dev/article/tired-of-smokers)<!-- HN:50727349:end --><!-- HN:50731511:start -->
+* [50731511](https://news.ycombinator.com/item?id=50731511) #5 8 points 2 comments -> [Codeberg has changed its Terms of Use](https://codeberg.org/Codeberg/org/compare/17bdb39b0c1ecd0e423f3ba592650ce57fcdfbf5..71149c7fc95ccfeae36109b5cddca339e4aa1473?files=TermsOfUse.md#diff-d760d688bb9b929b62db808bfc76abe4493d095a)<!-- HN:50731511:end --><!-- HN:50733034:start -->
+* [50733034](https://news.ycombinator.com/item?id=50733034) #30 3 points 1 comments -> [Devin Gets a GPU](https://devin.ai/blog/devin-gets-a-gpu)<!-- HN:50733034:end -->
