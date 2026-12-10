@@ -14,3 +14,8 @@
 * [50727349](https://news.ycombinator.com/item?id=50727349) #3 31 points 33 comments -> [I'm tired of being around smokers – Xetera](https://xetera.dev/article/tired-of-smokers)<!-- HN:50727349:end --><!-- HN:50731511:start -->
 * [50731511](https://news.ycombinator.com/item?id=50731511) #5 8 points 2 comments -> [Codeberg has changed its Terms of Use](https://codeberg.org/Codeberg/org/compare/17bdb39b0c1ecd0e423f3ba592650ce57fcdfbf5..71149c7fc95ccfeae36109b5cddca339e4aa1473?files=TermsOfUse.md#diff-d760d688bb9b929b62db808bfc76abe4493d095a)<!-- HN:50731511:end --><!-- HN:50733034:start -->
 * [50733034](https://news.ycombinator.com/item?id=50733034) #30 3 points 1 comments -> [Devin Gets a GPU](https://devin.ai/blog/devin-gets-a-gpu)<!-- HN:50733034:end -->
+#### **Thursday, December 3, 2026**
+<!-- HN:50740384:start -->
+* [50740384](https://news.ycombinator.com/item?id=50740384) #7 7 points 1 comments -> [Huawei 5G Wins Connectivity Solution of the Year at Africa Tech Festival](https://www.huawei.com/en/news/2026/11/atf-connectivity-solution-award)<!-- HN:50740384:end --><!-- HN:50751895:start -->
+* [50751895](https://news.ycombinator.com/item?id=50751895) #11 8 points 1 comments -> [Bare-metal C LLM engine for a 2006 PS3 (150.7 tok/s, 137x llama.cpp)](https://github.com/veniallc/cell-llm)<!-- HN:50751895:end --><!-- HN:50749455:start -->
+* [50749455](https://news.ycombinator.com/item?id=50749455) #25 56 points 5 comments -> [Rex is now publicly available](https://www.superlogical.com/rex)<!-- HN:50749455:end -->
