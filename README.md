@@ -95,4 +95,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 #### **Thursday, December 10, 2026**
 <!-- HN:50832504:start -->
 * [50832504](https://news.social-protocols.org/stats?id=50832504) #22 24 points 10 comments -> [Always the one reaching out? Good. Stay that way.](https://soonly.com/always-the-one-reaching-out/)<!-- HN:50832504:end --><!-- HN:50836008:start -->
-* [50836008](https://news.social-protocols.org/stats?id=50836008) #21 12 points 7 comments -> [P=NP claim (lean verified) by Nielsen, Semita [pdf]](https://philpapers.org/archive/NIEPND.pdf)<!-- HN:50836008:end -->
+* [50836008](https://news.social-protocols.org/stats?id=50836008) #21 12 points 7 comments -> [P=NP claim (lean verified) by Nielsen, Semita [pdf]](https://philpapers.org/archive/NIEPND.pdf)<!-- HN:50836008:end --><!-- HN:50835828:start -->
+* [50835828](https://news.social-protocols.org/stats?id=50835828) #2 22 points 40 comments -> [I'm funding my open source CMS with $300K](https://hatamoto.dev/post/funding-hatamoto-300k-no-vc)<!-- HN:50835828:end -->
