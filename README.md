@@ -92,3 +92,6 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [50825340](https://news.social-protocols.org/stats?id=50825340) #15 10 points 0 comments -> [Years Long Infiltration of a Clearnet Pedophile Advocacy Network](https://gpatricksec.substack.com/p/hidden-in-plain-site-a-years-long)<!-- HN:50825340:end --><!-- HN:50829535:start -->
 * [50829535](https://news.social-protocols.org/stats?id=50829535) #11 6 points 1 comments -> [Ergotamine-Coder-26B-A3B: 3.4B-active local coder for Apple Silicon (Apache 2.0)](https://github.com/RemergentSky/ergotamine)<!-- HN:50829535:end --><!-- HN:50830002:start -->
 * [50830002](https://news.social-protocols.org/stats?id=50830002) #10 29 points 12 comments -> [In software, anime tits are a good sign](https://blog.vaxry.net/articles/2026-animeTits)<!-- HN:50830002:end -->
+#### **Thursday, December 10, 2026**
+<!-- HN:50832504:start -->
+* [50832504](https://news.social-protocols.org/stats?id=50832504) #22 24 points 10 comments -> [Always the one reaching out? Good. Stay that way.](https://soonly.com/always-the-one-reaching-out/)<!-- HN:50832504:end -->
