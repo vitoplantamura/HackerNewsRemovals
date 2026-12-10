@@ -94,4 +94,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [50830002](https://news.social-protocols.org/stats?id=50830002) #10 29 points 12 comments -> [In software, anime tits are a good sign](https://blog.vaxry.net/articles/2026-animeTits)<!-- HN:50830002:end -->
 #### **Thursday, December 10, 2026**
 <!-- HN:50832504:start -->
-* [50832504](https://news.social-protocols.org/stats?id=50832504) #22 24 points 10 comments -> [Always the one reaching out? Good. Stay that way.](https://soonly.com/always-the-one-reaching-out/)<!-- HN:50832504:end -->
+* [50832504](https://news.social-protocols.org/stats?id=50832504) #22 24 points 10 comments -> [Always the one reaching out? Good. Stay that way.](https://soonly.com/always-the-one-reaching-out/)<!-- HN:50832504:end --><!-- HN:50836008:start -->
+* [50836008](https://news.social-protocols.org/stats?id=50836008) #21 12 points 7 comments -> [P=NP claim (lean verified) by Nielsen, Semita [pdf]](https://philpapers.org/archive/NIEPND.pdf)<!-- HN:50836008:end -->
