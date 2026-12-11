@@ -19,3 +19,8 @@
 * [50740384](https://news.ycombinator.com/item?id=50740384) #7 7 points 1 comments -> [Huawei 5G Wins Connectivity Solution of the Year at Africa Tech Festival](https://www.huawei.com/en/news/2026/11/atf-connectivity-solution-award)<!-- HN:50740384:end --><!-- HN:50751895:start -->
 * [50751895](https://news.ycombinator.com/item?id=50751895) #11 8 points 1 comments -> [Bare-metal C LLM engine for a 2006 PS3 (150.7 tok/s, 137x llama.cpp)](https://github.com/veniallc/cell-llm)<!-- HN:50751895:end --><!-- HN:50749455:start -->
 * [50749455](https://news.ycombinator.com/item?id=50749455) #25 56 points 5 comments -> [Rex is now publicly available](https://www.superlogical.com/rex)<!-- HN:50749455:end -->
+#### **Friday, December 4, 2026**
+<!-- HN:50754395:start -->
+* [50754395](https://news.ycombinator.com/item?id=50754395) #21 10 points 4 comments -> [Chicago Restaurant Staff Expel Nick Fuentes and Throw Raw Beef](https://demokratis.co.id/en/fuentes-expelled-chicago-restaurant)<!-- HN:50754395:end --><!-- HN:50755775:start -->
+* [50755775](https://news.ycombinator.com/item?id=50755775) #6 30 points 1 comments -> [Qwen4 35B A3B – Artificial Analysis](https://artificialanalysis.ai/models/qwen4-35b-a3b)<!-- HN:50755775:end --><!-- HN:50766590:start -->
+* [50766590](https://news.ycombinator.com/item?id=50766590) #28 3 points 0 comments -> [OpenAI solved a huge problem in computer science and didn't even notice](https://aitechnews.digital/story/openai-solved-a-huge-problem-in-computer-science-and-didn-t-even-notice-e79d819d6915/)<!-- HN:50766590:end -->
