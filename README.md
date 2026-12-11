@@ -94,3 +94,6 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [50841736](https://news.social-protocols.org/stats?id=50841736) #12 9 points 3 comments -> [Fly consolidating 17 datacenters into 6](https://fly.io/region-consolidation)<!-- HN:50841736:end --><!-- HN:50841671:start -->
 * [50841671](https://news.social-protocols.org/stats?id=50841671) #16 84 points 42 comments -> [Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us](https://www.youtube.com/watch?v=claxN4oxDuY)<!-- HN:50841671:end --><!-- HN:50845418:start -->
 * [50845418](https://news.social-protocols.org/stats?id=50845418) #23 24 points 8 comments -> [Netanyahu is ousted as prime minister of Israel](https://www.cnn.com/world/video/netanyahu-is-ousted-as-prime-minister-israel-digvid-vrtc)<!-- HN:50845418:end -->
+#### **Friday, December 11, 2026**
+<!-- HN:50851871:start -->
+* [50851871](https://news.social-protocols.org/stats?id=50851871) #7 9 points 0 comments -> [The Tragedy of Emmanuel Macron](https://worksinprogress.co/issue/the-tragedy-of-emmanuel-macron/)<!-- HN:50851871:end -->
