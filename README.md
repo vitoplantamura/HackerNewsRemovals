@@ -96,4 +96,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [50845418](https://news.social-protocols.org/stats?id=50845418) #23 24 points 8 comments -> [Netanyahu is ousted as prime minister of Israel](https://www.cnn.com/world/video/netanyahu-is-ousted-as-prime-minister-israel-digvid-vrtc)<!-- HN:50845418:end -->
 #### **Friday, December 11, 2026**
 <!-- HN:50851871:start -->
-* [50851871](https://news.social-protocols.org/stats?id=50851871) #7 9 points 0 comments -> [The Tragedy of Emmanuel Macron](https://worksinprogress.co/issue/the-tragedy-of-emmanuel-macron/)<!-- HN:50851871:end -->
+* [50851871](https://news.social-protocols.org/stats?id=50851871) #7 9 points 0 comments -> [The Tragedy of Emmanuel Macron](https://worksinprogress.co/issue/the-tragedy-of-emmanuel-macron/)<!-- HN:50851871:end --><!-- HN:50788801:start -->
+* [50788801](https://news.social-protocols.org/stats?id=50788801) #22 43 points 40 comments -> [My bike was stolen. I tracked it down and got it back](https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back)<!-- HN:50788801:end -->
