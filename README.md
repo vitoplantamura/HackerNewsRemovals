@@ -87,3 +87,6 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [50851871](https://news.social-protocols.org/stats?id=50851871) #7 9 points 0 comments -> [The Tragedy of Emmanuel Macron](https://worksinprogress.co/issue/the-tragedy-of-emmanuel-macron/)<!-- HN:50851871:end --><!-- HN:50851912:start -->
 * [50851912](https://news.social-protocols.org/stats?id=50851912) #7 369 points 146 comments -> [Whoops We All Relied on Microsoft and Got Burned Again](https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/)<!-- HN:50851912:end --><!-- HN:50857213:start -->
 * [50857213](https://news.social-protocols.org/stats?id=50857213) #17 5 points 2 comments -> [Reasons I Am Holding the Line on AI Programming](https://www.boringcactus.com/2026/11/30/not-ai-programming.html)<!-- HN:50857213:end -->
+#### **Saturday, December 12, 2026**
+<!-- HN:50861492:start -->
+* [50861492](https://news.social-protocols.org/stats?id=50861492) #26 10 points 5 comments -> [Pesto – free, open-source desktop client for Kubernetes](https://pesto.pt/)<!-- HN:50861492:end -->
