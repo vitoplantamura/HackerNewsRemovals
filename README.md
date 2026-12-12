@@ -89,4 +89,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [50857213](https://news.social-protocols.org/stats?id=50857213) #17 5 points 2 comments -> [Reasons I Am Holding the Line on AI Programming](https://www.boringcactus.com/2026/11/30/not-ai-programming.html)<!-- HN:50857213:end -->
 #### **Saturday, December 12, 2026**
 <!-- HN:50861492:start -->
-* [50861492](https://news.social-protocols.org/stats?id=50861492) #26 10 points 5 comments -> [Pesto – free, open-source desktop client for Kubernetes](https://pesto.pt/)<!-- HN:50861492:end -->
+* [50861492](https://news.social-protocols.org/stats?id=50861492) #26 10 points 5 comments -> [Pesto – free, open-source desktop client for Kubernetes](https://pesto.pt/)<!-- HN:50861492:end --><!-- HN:50834397:start -->
+* [50834397](https://news.social-protocols.org/stats?id=50834397) #13 6 points 5 comments -> [I almost got free McDonald's for life](https://tahag.dev/posts/mcdelivery-almost-free-order-bug)<!-- HN:50834397:end -->
