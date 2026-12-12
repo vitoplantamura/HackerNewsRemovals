@@ -43,18 +43,6 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 
 **NOTE**: always check whether a Story is a duplicate or not: this is a very reasonable reason for removal and unfortunately I have no way of automatically determining it in the service!
 
-#### **Saturday, December 5, 2026**
-<!-- HN:50769114:start -->
-* [50769114](https://news.social-protocols.org/stats?id=50769114) #6 34 points 14 comments -> [Millennium Prize Problems Update](https://www.claymath.org/news/millennium-prize-problems-update/)<!-- HN:50769114:end --><!-- HN:50717056:start -->
-* [50717056](https://news.social-protocols.org/stats?id=50717056) #20 5 points 0 comments -> [Why Pilots Reduce Speed Before Crossing into Oceanic Airspace](https://simpleflying.com/why-pilots-slow-oceanic-crossings/)<!-- HN:50717056:end --><!-- HN:50769076:start -->
-* [50769076](https://news.social-protocols.org/stats?id=50769076) #3 97 points 1 comments -> [OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false](https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026)<!-- HN:50769076:end --><!-- HN:50729996:start -->
-* [50729996](https://news.social-protocols.org/stats?id=50729996) #29 3 points 0 comments -> [Snowflake bill has a quiet line for every copy](https://medium.com/@yanivleven/your-snowflake-bill-has-a-quiet-line-for-every-copy-7d3799efaaf9)<!-- HN:50729996:end --><!-- HN:50774280:start -->
-* [50774280](https://news.social-protocols.org/stats?id=50774280) #29 42 points 21 comments -> [Pond – A Linux Operating System](https://www.butterfly.so/pond)<!-- HN:50774280:end --><!-- HN:50775658:start -->
-* [50775658](https://news.social-protocols.org/stats?id=50775658) #5 84 points 1 comments -> [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography/)<!-- HN:50775658:end --><!-- HN:50777447:start -->
-* [50777447](https://news.social-protocols.org/stats?id=50777447) #11 10 points 0 comments -> [Nvidia announces new Jensen Huang with upgraded memory](https://lzon.ca/posts/blog/000098-jensen-upgrade/)<!-- HN:50777447:end --><!-- HN:50777942:start -->
-* [50777942](https://news.social-protocols.org/stats?id=50777942) #16 4 points 4 comments -> [My Wi‑Fi was slow 15 feet from the router. Here is what fixed it](https://vigneshx.com/blog/14-fixing-my-home-wifi-with-a-coding-agent/)<!-- HN:50777942:end --><!-- HN:50778088:start -->
-* [50778088](https://news.social-protocols.org/stats?id=50778088) #13 8 points 0 comments -> [Want to test a nice Calendar for iOS en macOS? DailyCal](https://testflight.apple.com/join/ftKEMP6Q)<!-- HN:50778088:end --><!-- HN:50729397:start -->
-* [50729397](https://news.social-protocols.org/stats?id=50729397) #20 6 points 0 comments -> [The Asch Confirmity Experiments](https://en.wikipedia.org/wiki/Asch_conformity_experiments)<!-- HN:50729397:end -->
 #### **Sunday, December 6, 2026**
 <!-- HN:50779290:start -->
 * [50779290](https://news.social-protocols.org/stats?id=50779290) #25 7 points 0 comments -> [What one pharmacy owner taught me that 2,400 cold emails couldn't](https://markuprx.com/blog/markuprx-postmortem)<!-- HN:50779290:end --><!-- HN:50779551:start -->
