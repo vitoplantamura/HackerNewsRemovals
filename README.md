@@ -90,4 +90,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 #### **Saturday, December 12, 2026**
 <!-- HN:50861492:start -->
 * [50861492](https://news.social-protocols.org/stats?id=50861492) #26 10 points 5 comments -> [Pesto – free, open-source desktop client for Kubernetes](https://pesto.pt/)<!-- HN:50861492:end --><!-- HN:50834397:start -->
-* [50834397](https://news.social-protocols.org/stats?id=50834397) #13 6 points 5 comments -> [I almost got free McDonald's for life](https://tahag.dev/posts/mcdelivery-almost-free-order-bug)<!-- HN:50834397:end -->
+* [50834397](https://news.social-protocols.org/stats?id=50834397) #13 6 points 5 comments -> [I almost got free McDonald's for life](https://tahag.dev/posts/mcdelivery-almost-free-order-bug)<!-- HN:50834397:end --><!-- HN:50868371:start -->
+* [50868371](https://news.social-protocols.org/stats?id=50868371) #7 14 points 2 comments -> [I looked at 767 YC startups](https://chrystianschutz.com/blog/yc-767-startups/)<!-- HN:50868371:end -->
