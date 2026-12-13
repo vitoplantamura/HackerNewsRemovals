@@ -88,4 +88,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 #### **Sunday, December 13, 2026**
 <!-- HN:50871509:start -->
 * [50871509](https://news.social-protocols.org/stats?id=50871509) #18 4 points 9 comments -> [Cat Petting Simulator – Astra 6.3 Edition](https://dthree.github.io/cat-petting-simluator-2-0/)<!-- HN:50871509:end --><!-- HN:50874821:start -->
-* [50874821](https://news.social-protocols.org/stats?id=50874821) #17 4 points 1 comments -> [All-uncensored-AI: Your own uncensored AI on your computer or phone. One](https://github.com/51bodila/all-uncensored-ai)<!-- HN:50874821:end -->
+* [50874821](https://news.social-protocols.org/stats?id=50874821) #17 4 points 1 comments -> [All-uncensored-AI: Your own uncensored AI on your computer or phone. One](https://github.com/51bodila/all-uncensored-ai)<!-- HN:50874821:end --><!-- HN:50874344:start -->
+* [50874344](https://news.social-protocols.org/stats?id=50874344) #5 31 points 41 comments -> [Ace Music V1 Flash: Local open weight text to song](https://github.com/ACE-Music/ACE-Music-V1-Flash)<!-- HN:50874344:end -->
