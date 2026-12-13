@@ -87,4 +87,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [50869132](https://news.social-protocols.org/stats?id=50869132) #17 40 points 17 comments -> [Is Your Son Giving His Computer an Allowance?](https://dennis.text-incubation.com/)<!-- HN:50869132:end -->
 #### **Sunday, December 13, 2026**
 <!-- HN:50871509:start -->
-* [50871509](https://news.social-protocols.org/stats?id=50871509) #18 4 points 9 comments -> [Cat Petting Simulator – Astra 6.3 Edition](https://dthree.github.io/cat-petting-simluator-2-0/)<!-- HN:50871509:end -->
+* [50871509](https://news.social-protocols.org/stats?id=50871509) #18 4 points 9 comments -> [Cat Petting Simulator – Astra 6.3 Edition](https://dthree.github.io/cat-petting-simluator-2-0/)<!-- HN:50871509:end --><!-- HN:50874821:start -->
+* [50874821](https://news.social-protocols.org/stats?id=50874821) #17 4 points 1 comments -> [All-uncensored-AI: Your own uncensored AI on your computer or phone. One](https://github.com/51bodila/all-uncensored-ai)<!-- HN:50874821:end -->
