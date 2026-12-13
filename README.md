@@ -43,15 +43,6 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 
 **NOTE**: always check whether a Story is a duplicate or not: this is a very reasonable reason for removal and unfortunately I have no way of automatically determining it in the service!
 
-#### **Sunday, December 6, 2026**
-<!-- HN:50779290:start -->
-* [50779290](https://news.social-protocols.org/stats?id=50779290) #25 7 points 0 comments -> [What one pharmacy owner taught me that 2,400 cold emails couldn't](https://markuprx.com/blog/markuprx-postmortem)<!-- HN:50779290:end --><!-- HN:50779551:start -->
-* [50779551](https://news.social-protocols.org/stats?id=50779551) #13 10 points 0 comments -> [Why did DoorDash Win (2025)?](https://www.danhock.co/p/why-did-doordash-win)<!-- HN:50779551:end --><!-- HN:50756007:start -->
-* [50756007](https://news.social-protocols.org/stats?id=50756007) #21 5 points 0 comments -> [I bought 100 e-ink shelf tags for a project that fell through.Now they're clocks](https://terenceang.com/blog/2026-08-18-hema-esl-clock)<!-- HN:50756007:end --><!-- HN:50780266:start -->
-* [50780266](https://news.social-protocols.org/stats?id=50780266) #11 8 points 1 comments -> [Show HN: Bebox – back end in a box, inside a single process](https://bebox.run)<!-- HN:50780266:end --><!-- HN:50783594:start -->
-* [50783594](https://news.social-protocols.org/stats?id=50783594) #8 10 points 0 comments -> [Pentagon Orders Software Factories Cut Off from Internet](https://unbiasedheadlines.com/article/department-of-war-orders-software-factories-isolated-from-internet-senior)<!-- HN:50783594:end --><!-- HN:50719589:start -->
-* [50719589](https://news.social-protocols.org/stats?id=50719589) #29 11 points 2 comments -> [Dexterity assessment of hospital workers: prospective comparative study](https://www.bmj.com/content/387/bmj-2024-081814)<!-- HN:50719589:end --><!-- HN:50786147:start -->
-* [50786147](https://news.social-protocols.org/stats?id=50786147) #25 4 points 0 comments -> [Cities are for people, not cars](https://blauhai.at/articles/cities-are-for-people-not-cars)<!-- HN:50786147:end -->
 #### **Monday, December 7, 2026**
 <!-- HN:50789171:start -->
 * [50789171](https://news.social-protocols.org/stats?id=50789171) #19 11 points 14 comments -> [FyshOS v0.1 – The First Fyne Desktop Distribution Makes a Splash](http://fyne.io/blog/2026/12/06/fyshos-0.1/)<!-- HN:50789171:end --><!-- HN:50789720:start -->

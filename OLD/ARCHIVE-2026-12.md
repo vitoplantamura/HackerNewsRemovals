@@ -36,3 +36,12 @@
 * [50777942](https://news.ycombinator.com/item?id=50777942) #16 4 points 4 comments -> [My Wi‑Fi was slow 15 feet from the router. Here is what fixed it](https://vigneshx.com/blog/14-fixing-my-home-wifi-with-a-coding-agent/)<!-- HN:50777942:end --><!-- HN:50778088:start -->
 * [50778088](https://news.ycombinator.com/item?id=50778088) #13 8 points 0 comments -> [Want to test a nice Calendar for iOS en macOS? DailyCal](https://testflight.apple.com/join/ftKEMP6Q)<!-- HN:50778088:end --><!-- HN:50729397:start -->
 * [50729397](https://news.ycombinator.com/item?id=50729397) #20 6 points 0 comments -> [The Asch Confirmity Experiments](https://en.wikipedia.org/wiki/Asch_conformity_experiments)<!-- HN:50729397:end -->
+#### **Sunday, December 6, 2026**
+<!-- HN:50779290:start -->
+* [50779290](https://news.ycombinator.com/item?id=50779290) #25 7 points 0 comments -> [What one pharmacy owner taught me that 2,400 cold emails couldn't](https://markuprx.com/blog/markuprx-postmortem)<!-- HN:50779290:end --><!-- HN:50779551:start -->
+* [50779551](https://news.ycombinator.com/item?id=50779551) #13 10 points 0 comments -> [Why did DoorDash Win (2025)?](https://www.danhock.co/p/why-did-doordash-win)<!-- HN:50779551:end --><!-- HN:50756007:start -->
+* [50756007](https://news.ycombinator.com/item?id=50756007) #21 5 points 0 comments -> [I bought 100 e-ink shelf tags for a project that fell through.Now they're clocks](https://terenceang.com/blog/2026-08-18-hema-esl-clock)<!-- HN:50756007:end --><!-- HN:50780266:start -->
+* [50780266](https://news.ycombinator.com/item?id=50780266) #11 8 points 1 comments -> [Show HN: Bebox – back end in a box, inside a single process](https://bebox.run)<!-- HN:50780266:end --><!-- HN:50783594:start -->
+* [50783594](https://news.ycombinator.com/item?id=50783594) #8 10 points 0 comments -> [Pentagon Orders Software Factories Cut Off from Internet](https://unbiasedheadlines.com/article/department-of-war-orders-software-factories-isolated-from-internet-senior)<!-- HN:50783594:end --><!-- HN:50719589:start -->
+* [50719589](https://news.ycombinator.com/item?id=50719589) #29 11 points 2 comments -> [Dexterity assessment of hospital workers: prospective comparative study](https://www.bmj.com/content/387/bmj-2024-081814)<!-- HN:50719589:end --><!-- HN:50786147:start -->
+* [50786147](https://news.ycombinator.com/item?id=50786147) #25 4 points 0 comments -> [Cities are for people, not cars](https://blauhai.at/articles/cities-are-for-people-not-cars)<!-- HN:50786147:end -->
