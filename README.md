@@ -85,3 +85,6 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [50868371](https://news.social-protocols.org/stats?id=50868371) #7 14 points 2 comments -> [I looked at 767 YC startups](https://chrystianschutz.com/blog/yc-767-startups/)<!-- HN:50868371:end --><!-- HN:50864383:start -->
 * [50864383](https://news.social-protocols.org/stats?id=50864383) #13 36 points 1 comments -> [Acorn Computers co-founder Chris Curry has died](https://www.bbc.co.uk/news/articles/cw62p1pevy79o)<!-- HN:50864383:end --><!-- HN:50869132:start -->
 * [50869132](https://news.social-protocols.org/stats?id=50869132) #17 40 points 17 comments -> [Is Your Son Giving His Computer an Allowance?](https://dennis.text-incubation.com/)<!-- HN:50869132:end -->
+#### **Sunday, December 13, 2026**
+<!-- HN:50871509:start -->
+* [50871509](https://news.social-protocols.org/stats?id=50871509) #18 4 points 9 comments -> [Cat Petting Simulator – Astra 6.3 Edition](https://dthree.github.io/cat-petting-simluator-2-0/)<!-- HN:50871509:end -->
