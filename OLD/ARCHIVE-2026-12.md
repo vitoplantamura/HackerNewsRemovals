@@ -45,3 +45,9 @@
 * [50783594](https://news.ycombinator.com/item?id=50783594) #8 10 points 0 comments -> [Pentagon Orders Software Factories Cut Off from Internet](https://unbiasedheadlines.com/article/department-of-war-orders-software-factories-isolated-from-internet-senior)<!-- HN:50783594:end --><!-- HN:50719589:start -->
 * [50719589](https://news.ycombinator.com/item?id=50719589) #29 11 points 2 comments -> [Dexterity assessment of hospital workers: prospective comparative study](https://www.bmj.com/content/387/bmj-2024-081814)<!-- HN:50719589:end --><!-- HN:50786147:start -->
 * [50786147](https://news.ycombinator.com/item?id=50786147) #25 4 points 0 comments -> [Cities are for people, not cars](https://blauhai.at/articles/cities-are-for-people-not-cars)<!-- HN:50786147:end -->
+#### **Monday, December 7, 2026**
+<!-- HN:50789171:start -->
+* [50789171](https://news.ycombinator.com/item?id=50789171) #19 11 points 14 comments -> [FyshOS v0.1 – The First Fyne Desktop Distribution Makes a Splash](http://fyne.io/blog/2026/12/06/fyshos-0.1/)<!-- HN:50789171:end --><!-- HN:50789720:start -->
+* [50789720](https://news.ycombinator.com/item?id=50789720) #12 5 points 0 comments -> [How is this not a war](https://ai-watch.live/event/hk-water-supplies-department-e-application-breach)<!-- HN:50789720:end --><!-- HN:50794338:start -->
+* [50794338](https://news.ycombinator.com/item?id=50794338) #30 164 points 128 comments -> [Tesla, SpaceX Call Off Merger Talks](https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV)<!-- HN:50794338:end --><!-- HN:50801596:start -->
+* [50801596](https://news.ycombinator.com/item?id=50801596) #27 6 points 0 comments -> [Boob.horse](https://boob.horse/)<!-- HN:50801596:end -->
