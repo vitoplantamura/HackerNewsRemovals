@@ -89,4 +89,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 #### **Monday, December 14, 2026**
 <!-- HN:50884989:start -->
 * [50884989](https://news.social-protocols.org/stats?id=50884989) #19 18 points 10 comments -> [MIT professors envision a new university to address engineer shortage](https://www.unionleader.com/news/nation-world/mit-professors-envision-a-new-university-to-address-engineer-shortage-f1597b57)<!-- HN:50884989:end --><!-- HN:50886001:start -->
-* [50886001](https://news.social-protocols.org/stats?id=50886001) #7 70 points 11 comments -> [Instagram, WhatsApp, Muse, and other Meta products down](https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/)<!-- HN:50886001:end -->
+* [50886001](https://news.social-protocols.org/stats?id=50886001) #7 70 points 11 comments -> [Instagram, WhatsApp, Muse, and other Meta products down](https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/)<!-- HN:50886001:end --><!-- HN:50887789:start -->
+* [50887789](https://news.social-protocols.org/stats?id=50887789) #9 4 points 0 comments -> [God Gives Sleep to His Beloved](https://jeremysarber.com/god-gives-sleep-to-his-beloved)<!-- HN:50887789:end -->
