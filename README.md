@@ -88,6 +88,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [50881264](https://news.social-protocols.org/stats?id=50881264) #10 10 points 2 comments -> [Proof of the Dao De Jing 42 Conjecture](https://github.com/yuj1r0/dao42)<!-- HN:50881264:end -->
 #### **Monday, December 14, 2026**
 <!-- HN:50884989:start -->
-* [50884989](https://news.social-protocols.org/stats?id=50884989) #19 18 points 10 comments -> [MIT professors envision a new university to address engineer shortage](https://www.unionleader.com/news/nation-world/mit-professors-envision-a-new-university-to-address-engineer-shortage-f1597b57)<!-- HN:50884989:end --><!-- HN:50885546:start -->
-* [50885546](https://news.social-protocols.org/stats?id=50885546) #21 26 points 40 comments -> [TortoiseGit for Everyone](https://github.com/TurkeyMan/tortilla)<!-- HN:50885546:end --><!-- HN:50886001:start -->
+* [50884989](https://news.social-protocols.org/stats?id=50884989) #19 18 points 10 comments -> [MIT professors envision a new university to address engineer shortage](https://www.unionleader.com/news/nation-world/mit-professors-envision-a-new-university-to-address-engineer-shortage-f1597b57)<!-- HN:50884989:end --><!-- HN:50886001:start -->
 * [50886001](https://news.social-protocols.org/stats?id=50886001) #7 70 points 11 comments -> [Instagram, WhatsApp, Muse, and other Meta products down](https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/)<!-- HN:50886001:end -->
