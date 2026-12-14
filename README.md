@@ -86,3 +86,6 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [50874344](https://news.social-protocols.org/stats?id=50874344) #5 31 points 41 comments -> [Ace Music V1 Flash: Local open weight text to song](https://github.com/ACE-Music/ACE-Music-V1-Flash)<!-- HN:50874344:end --><!-- HN:50879112:start -->
 * [50879112](https://news.social-protocols.org/stats?id=50879112) #26 19 points 4 comments -> [TikTok permanently banned Palestinian-American Hamzah Saadah with 7M followers](https://twitter.com/JimmyJ4thewin/status/2131855610748514452)<!-- HN:50879112:end --><!-- HN:50881264:start -->
 * [50881264](https://news.social-protocols.org/stats?id=50881264) #10 10 points 2 comments -> [Proof of the Dao De Jing 42 Conjecture](https://github.com/yuj1r0/dao42)<!-- HN:50881264:end -->
+#### **Monday, December 14, 2026**
+<!-- HN:50884989:start -->
+* [50884989](https://news.social-protocols.org/stats?id=50884989) #19 18 points 10 comments -> [MIT professors envision a new university to address engineer shortage](https://www.unionleader.com/news/nation-world/mit-professors-envision-a-new-university-to-address-engineer-shortage-f1597b57)<!-- HN:50884989:end -->
