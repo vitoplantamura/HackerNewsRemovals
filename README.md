@@ -92,3 +92,6 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [50896787](https://news.social-protocols.org/stats?id=50896787) #27 25 points 14 comments -> [Show HN: SVG that boots Linux](https://svglinux.pages.dev)<!-- HN:50896787:end --><!-- HN:50830528:start -->
 * [50830528](https://news.social-protocols.org/stats?id=50830528) #25 61 points 54 comments -> [The Strange 18-Century Moral Panic over Reading Novels](https://www.openculture.com/2026/12/when-a-reading-plague-swept-across-18th-century-europe.html)<!-- HN:50830528:end --><!-- HN:50825167:start -->
 * [50825167](https://news.social-protocols.org/stats?id=50825167) #28 23 points 0 comments -> [One Postgres branch after another](https://boringsql.com/posts/how-postgresql-branching/)<!-- HN:50825167:end -->
+#### **Tuesday, December 15, 2026**
+<!-- HN:50866993:start -->
+* [50866993](https://news.social-protocols.org/stats?id=50866993) #2 79 points 32 comments -> [Why the Vulnerability Flood Is 40 Years of Willful Technical Debt](https://ieeexplore.ieee.org/document/11839121)<!-- HN:50866993:end -->
