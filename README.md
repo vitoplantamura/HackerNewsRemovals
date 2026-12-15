@@ -43,16 +43,6 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 
 **NOTE**: always check whether a Story is a duplicate or not: this is a very reasonable reason for removal and unfortunately I have no way of automatically determining it in the service!
 
-#### **Tuesday, December 8, 2026**
-<!-- HN:50804112:start -->
-* [50804112](https://news.social-protocols.org/stats?id=50804112) #12 13 points 3 comments -> [Alpöge Claims Claude Helped Prove the Abc Conjecture: Claimed vs. Verified](https://explainx.ai/blog/levent-alpoge-abc-conjecture-vojta-claude-lean-statements-only-claimed-vs-verified-december-2026)<!-- HN:50804112:end --><!-- HN:50807159:start -->
-* [50807159](https://news.social-protocols.org/stats?id=50807159) #27 14 points 6 comments -> [Germany's AfD becomes first far-right party to lead a state since WWII](https://www.dw.com/en/germanys-afd-becomes-first-far-right-party-to-lead-a-state-since-wwii/live-80147209)<!-- HN:50807159:end --><!-- HN:50807427:start -->
-* [50807427](https://news.social-protocols.org/stats?id=50807427) #6 7 points 0 comments -> [Show HN: Ladybird browser engine ported to Android](https://tenlux.tech/ladybird/en/)<!-- HN:50807427:end --><!-- HN:50807101:start -->
-* [50807101](https://news.social-protocols.org/stats?id=50807101) #15 8 points 1 comments -> [Deep Research Agents to Try in 2027](https://extranous.com/blog/top-deep-research-ai-tools-2027/)<!-- HN:50807101:end --><!-- HN:50774076:start -->
-* [50774076](https://news.social-protocols.org/stats?id=50774076) #24 8 points 0 comments -> [Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries](https://arxiv.org/abs/2611.27112)<!-- HN:50774076:end --><!-- HN:50807349:start -->
-* [50807349](https://news.social-protocols.org/stats?id=50807349) #8 296 points 201 comments -> ['War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down](https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en)<!-- HN:50807349:end --><!-- HN:50765356:start -->
-* [50765356](https://news.social-protocols.org/stats?id=50765356) #16 86 points 0 comments -> [Solving the 1B Concurrent Connections (C1B) Problem on My Laptop](https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/)<!-- HN:50765356:end --><!-- HN:50815150:start -->
-* [50815150](https://news.social-protocols.org/stats?id=50815150) #11 9 points 4 comments -> [You-Must-Not-Be-in-My-Tribe Disease](https://asopposedtowhat.com/posts/you-must-not-be-in-my-tribe-disease/)<!-- HN:50815150:end -->
 #### **Wednesday, December 9, 2026**
 <!-- HN:50818115:start -->
 * [50818115](https://news.social-protocols.org/stats?id=50818115) #24 40 points 40 comments -> [Apple launches iPhone which can be restricted remotely for missed payments](https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/)<!-- HN:50818115:end --><!-- HN:50758002:start -->
