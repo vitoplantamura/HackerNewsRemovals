@@ -94,5 +94,4 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [50825167](https://news.social-protocols.org/stats?id=50825167) #28 23 points 0 comments -> [One Postgres branch after another](https://boringsql.com/posts/how-postgresql-branching/)<!-- HN:50825167:end -->
 #### **Tuesday, December 15, 2026**
 <!-- HN:50866993:start -->
-* [50866993](https://news.social-protocols.org/stats?id=50866993) #2 79 points 32 comments -> [Why the Vulnerability Flood Is 40 Years of Willful Technical Debt](https://ieeexplore.ieee.org/document/11839121)<!-- HN:50866993:end --><!-- HN:50901760:start -->
-* [50901760](https://news.social-protocols.org/stats?id=50901760) #20 29 points 40 comments -> [Why Scientists Can't Recreate the Sound of Stradivarius Violins](https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html)<!-- HN:50901760:end -->
+* [50866993](https://news.social-protocols.org/stats?id=50866993) #2 79 points 32 comments -> [Why the Vulnerability Flood Is 40 Years of Willful Technical Debt](https://ieeexplore.ieee.org/document/11839121)<!-- HN:50866993:end -->
