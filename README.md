@@ -88,5 +88,4 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 #### **Tuesday, December 15, 2026**
 <!-- HN:50866993:start -->
 * [50866993](https://news.social-protocols.org/stats?id=50866993) #2 79 points 32 comments -> [Why the Vulnerability Flood Is 40 Years of Willful Technical Debt](https://ieeexplore.ieee.org/document/11839121)<!-- HN:50866993:end --><!-- HN:50905945:start -->
-* [50905945](https://news.social-protocols.org/stats?id=50905945) #26 88 points 48 comments -> [Beal's Conjecture has been solved by OpenAI [pdf]](https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf)<!-- HN:50905945:end --><!-- HN:50857466:start -->
-* [50857466](https://news.social-protocols.org/stats?id=50857466) #18 47 points 40 comments -> [Why Devs Shouldn't Concatenate Translated Strings](https://ivylocalization.com/articles/why-devs-shouldnt-concatenate-translated-strings)<!-- HN:50857466:end -->
+* [50905945](https://news.social-protocols.org/stats?id=50905945) #26 88 points 48 comments -> [Beal's Conjecture has been solved by OpenAI [pdf]](https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf)<!-- HN:50905945:end -->
