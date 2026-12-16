@@ -91,5 +91,4 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [50905945](https://news.social-protocols.org/stats?id=50905945) #26 88 points 48 comments -> [Beal's Conjecture has been solved by OpenAI [pdf]](https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf)<!-- HN:50905945:end -->
 #### **Wednesday, December 16, 2026**
 <!-- HN:50913309:start -->
-* [50913309](https://news.social-protocols.org/stats?id=50913309) #9 7 points 0 comments -> [A Word on Generative AI](https://lowendmac.com/2026/a-word-on-generative-ai/)<!-- HN:50913309:end --><!-- HN:50913048:start -->
-* [50913048](https://news.social-protocols.org/stats?id=50913048) #1 315 points 136 comments -> [Protect Open Models. Protect Free Speech. Protect American Innovation](https://openintelligence.foundation/protect-open-models/)<!-- HN:50913048:end -->
+* [50913309](https://news.social-protocols.org/stats?id=50913309) #9 7 points 0 comments -> [A Word on Generative AI](https://lowendmac.com/2026/a-word-on-generative-ai/)<!-- HN:50913309:end -->
