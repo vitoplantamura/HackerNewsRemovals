@@ -92,4 +92,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [50926329](https://news.social-protocols.org/stats?id=50926329) #11 51 points 11 comments -> [They're Made Out of Meat](https://web.mit.edu/people/dpolicar/writing/prose/text/thinkingMeat.html)<!-- HN:50926329:end -->
 #### **Thursday, December 17, 2026**
 <!-- HN:50935665:start -->
-* [50935665](https://news.social-protocols.org/stats?id=50935665) #6 79 points 89 comments -> [Thailand to charge $13 entry fee](https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists)<!-- HN:50935665:end -->
+* [50935665](https://news.social-protocols.org/stats?id=50935665) #6 79 points 89 comments -> [Thailand to charge $13 entry fee](https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists)<!-- HN:50935665:end --><!-- HN:50938426:start -->
+* [50938426](https://news.social-protocols.org/stats?id=50938426) #10 20 points 6 comments -> [Cloudflare warrant cannary last updated 2024](https://www.cloudflare.com/transparency/rss.xml)<!-- HN:50938426:end -->
