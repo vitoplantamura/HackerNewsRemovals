@@ -90,3 +90,6 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [50920154](https://news.social-protocols.org/stats?id=50920154) #7 8 points 5 comments -> [What Happened to 3dfx](https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/)<!-- HN:50920154:end --><!-- HN:50923923:start -->
 * [50923923](https://news.social-protocols.org/stats?id=50923923) #29 14 points 8 comments -> [Claude's Constitution](https://www.anthropic.com/constitution)<!-- HN:50923923:end --><!-- HN:50926329:start -->
 * [50926329](https://news.social-protocols.org/stats?id=50926329) #11 51 points 11 comments -> [They're Made Out of Meat](https://web.mit.edu/people/dpolicar/writing/prose/text/thinkingMeat.html)<!-- HN:50926329:end -->
+#### **Thursday, December 17, 2026**
+<!-- HN:50935665:start -->
+* [50935665](https://news.social-protocols.org/stats?id=50935665) #6 79 points 89 comments -> [Thailand to charge $13 entry fee](https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists)<!-- HN:50935665:end -->
