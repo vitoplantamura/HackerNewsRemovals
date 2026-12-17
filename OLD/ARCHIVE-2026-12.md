@@ -68,3 +68,10 @@
 * [50825340](https://news.ycombinator.com/item?id=50825340) #15 10 points 0 comments -> [Years Long Infiltration of a Clearnet Pedophile Advocacy Network](https://gpatricksec.substack.com/p/hidden-in-plain-site-a-years-long)<!-- HN:50825340:end --><!-- HN:50829535:start -->
 * [50829535](https://news.ycombinator.com/item?id=50829535) #11 6 points 1 comments -> [Ergotamine-Coder-26B-A3B: 3.4B-active local coder for Apple Silicon (Apache 2.0)](https://github.com/RemergentSky/ergotamine)<!-- HN:50829535:end --><!-- HN:50830002:start -->
 * [50830002](https://news.ycombinator.com/item?id=50830002) #10 29 points 12 comments -> [In software, anime tits are a good sign](https://blog.vaxry.net/articles/2026-animeTits)<!-- HN:50830002:end -->
+#### **Thursday, December 10, 2026**
+<!-- HN:50832504:start -->
+* [50832504](https://news.ycombinator.com/item?id=50832504) #22 24 points 10 comments -> [Always the one reaching out? Good. Stay that way.](https://soonly.com/always-the-one-reaching-out/)<!-- HN:50832504:end --><!-- HN:50836008:start -->
+* [50836008](https://news.ycombinator.com/item?id=50836008) #21 12 points 7 comments -> [P=NP claim (lean verified) by Nielsen, Semita [pdf]](https://philpapers.org/archive/NIEPND.pdf)<!-- HN:50836008:end --><!-- HN:50841736:start -->
+* [50841736](https://news.ycombinator.com/item?id=50841736) #12 9 points 3 comments -> [Fly consolidating 17 datacenters into 6](https://fly.io/region-consolidation)<!-- HN:50841736:end --><!-- HN:50841671:start -->
+* [50841671](https://news.ycombinator.com/item?id=50841671) #16 84 points 42 comments -> [Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us](https://www.youtube.com/watch?v=claxN4oxDuY)<!-- HN:50841671:end --><!-- HN:50845418:start -->
+* [50845418](https://news.ycombinator.com/item?id=50845418) #23 24 points 8 comments -> [Netanyahu is ousted as prime minister of Israel](https://www.cnn.com/world/video/netanyahu-is-ousted-as-prime-minister-israel-digvid-vrtc)<!-- HN:50845418:end -->
