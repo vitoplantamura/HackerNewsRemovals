@@ -94,4 +94,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [50939470](https://news.social-protocols.org/stats?id=50939470) #10 74 points 3 comments -> [A newly discovered material superconducts at a record-breaking 0°C](https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c)<!-- HN:50939470:end -->
 #### **Friday, December 18, 2026**
 <!-- HN:50947831:start -->
-* [50947831](https://news.social-protocols.org/stats?id=50947831) #5 22 points 4 comments -> [The Hacker News Field Sabotage Manual](https://ajaychavda.com/blog/hacker-news-field-sabotage-manual)<!-- HN:50947831:end -->
+* [50947831](https://news.social-protocols.org/stats?id=50947831) #5 22 points 4 comments -> [The Hacker News Field Sabotage Manual](https://ajaychavda.com/blog/hacker-news-field-sabotage-manual)<!-- HN:50947831:end --><!-- HN:50949528:start -->
+* [50949528](https://news.social-protocols.org/stats?id=50949528) #6 9 points 3 comments -> [Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep](https://valuationvertigo.com/map)<!-- HN:50949528:end -->
