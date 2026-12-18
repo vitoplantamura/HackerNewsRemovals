@@ -96,4 +96,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 <!-- HN:50947831:start -->
 * [50947831](https://news.social-protocols.org/stats?id=50947831) #5 22 points 4 comments -> [The Hacker News Field Sabotage Manual](https://ajaychavda.com/blog/hacker-news-field-sabotage-manual)<!-- HN:50947831:end --><!-- HN:50949528:start -->
 * [50949528](https://news.social-protocols.org/stats?id=50949528) #6 9 points 3 comments -> [Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep](https://valuationvertigo.com/map)<!-- HN:50949528:end --><!-- HN:50951007:start -->
-* [50951007](https://news.social-protocols.org/stats?id=50951007) #18 7 points 5 comments -> [Show HN: I built a calendar where to-do list is part of the event](https://apps.apple.com/ph/app/daily-planner-zesfy/id6479947874)<!-- HN:50951007:end -->
+* [50951007](https://news.social-protocols.org/stats?id=50951007) #18 7 points 5 comments -> [Show HN: I built a calendar where to-do list is part of the event](https://apps.apple.com/ph/app/daily-planner-zesfy/id6479947874)<!-- HN:50951007:end --><!-- HN:50957468:start -->
+* [50957468](https://news.social-protocols.org/stats?id=50957468) #17 34 points 3 comments -> [Muse Glimmer 1.5](https://research.meta.ai/blog/muse-glimmer-1-5)<!-- HN:50957468:end -->
