@@ -75,3 +75,8 @@
 * [50841736](https://news.ycombinator.com/item?id=50841736) #12 9 points 3 comments -> [Fly consolidating 17 datacenters into 6](https://fly.io/region-consolidation)<!-- HN:50841736:end --><!-- HN:50841671:start -->
 * [50841671](https://news.ycombinator.com/item?id=50841671) #16 84 points 42 comments -> [Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us](https://www.youtube.com/watch?v=claxN4oxDuY)<!-- HN:50841671:end --><!-- HN:50845418:start -->
 * [50845418](https://news.ycombinator.com/item?id=50845418) #23 24 points 8 comments -> [Netanyahu is ousted as prime minister of Israel](https://www.cnn.com/world/video/netanyahu-is-ousted-as-prime-minister-israel-digvid-vrtc)<!-- HN:50845418:end -->
+#### **Friday, December 11, 2026**
+<!-- HN:50851871:start -->
+* [50851871](https://news.ycombinator.com/item?id=50851871) #7 9 points 0 comments -> [The Tragedy of Emmanuel Macron](https://worksinprogress.co/issue/the-tragedy-of-emmanuel-macron/)<!-- HN:50851871:end --><!-- HN:50851912:start -->
+* [50851912](https://news.ycombinator.com/item?id=50851912) #7 369 points 146 comments -> [Whoops We All Relied on Microsoft and Got Burned Again](https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/)<!-- HN:50851912:end --><!-- HN:50857213:start -->
+* [50857213](https://news.ycombinator.com/item?id=50857213) #17 5 points 2 comments -> [Reasons I Am Holding the Line on AI Programming](https://www.boringcactus.com/2026/11/30/not-ai-programming.html)<!-- HN:50857213:end -->
