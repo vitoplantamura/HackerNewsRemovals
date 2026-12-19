@@ -94,4 +94,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 <!-- HN:50909299:start -->
 * [50909299](https://news.social-protocols.org/stats?id=50909299) #18 7 points 1 comments -> [Make More Grayspaces](https://www.lesswrong.com/posts/kJCZFvn5gY5C8nEwJ/make-more-grayspaces)<!-- HN:50909299:end --><!-- HN:50964278:start -->
 * [50964278](https://news.social-protocols.org/stats?id=50964278) #17 20 points 3 comments -> [No Thanks](https://github.com/anthropics/rattle/pull/27)<!-- HN:50964278:end --><!-- HN:50965473:start -->
-* [50965473](https://news.social-protocols.org/stats?id=50965473) #16 10 points 0 comments -> [FUTO](https://futo.tech)<!-- HN:50965473:end -->
+* [50965473](https://news.social-protocols.org/stats?id=50965473) #16 10 points 0 comments -> [FUTO](https://futo.tech)<!-- HN:50965473:end --><!-- HN:50968297:start -->
+* [50968297](https://news.social-protocols.org/stats?id=50968297) #7 23 points 5 comments -> [No Thanks](https://github.com/anthropics/rattle/pull/27)<!-- HN:50968297:end -->
