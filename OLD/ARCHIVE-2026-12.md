@@ -80,3 +80,10 @@
 * [50851871](https://news.ycombinator.com/item?id=50851871) #7 9 points 0 comments -> [The Tragedy of Emmanuel Macron](https://worksinprogress.co/issue/the-tragedy-of-emmanuel-macron/)<!-- HN:50851871:end --><!-- HN:50851912:start -->
 * [50851912](https://news.ycombinator.com/item?id=50851912) #7 369 points 146 comments -> [Whoops We All Relied on Microsoft and Got Burned Again](https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/)<!-- HN:50851912:end --><!-- HN:50857213:start -->
 * [50857213](https://news.ycombinator.com/item?id=50857213) #17 5 points 2 comments -> [Reasons I Am Holding the Line on AI Programming](https://www.boringcactus.com/2026/11/30/not-ai-programming.html)<!-- HN:50857213:end -->
+#### **Saturday, December 12, 2026**
+<!-- HN:50861492:start -->
+* [50861492](https://news.ycombinator.com/item?id=50861492) #26 10 points 5 comments -> [Pesto – free, open-source desktop client for Kubernetes](https://pesto.pt/)<!-- HN:50861492:end --><!-- HN:50834397:start -->
+* [50834397](https://news.ycombinator.com/item?id=50834397) #13 6 points 5 comments -> [I almost got free McDonald's for life](https://tahag.dev/posts/mcdelivery-almost-free-order-bug)<!-- HN:50834397:end --><!-- HN:50868371:start -->
+* [50868371](https://news.ycombinator.com/item?id=50868371) #7 14 points 2 comments -> [I looked at 767 YC startups](https://chrystianschutz.com/blog/yc-767-startups/)<!-- HN:50868371:end --><!-- HN:50864383:start -->
+* [50864383](https://news.ycombinator.com/item?id=50864383) #13 36 points 1 comments -> [Acorn Computers co-founder Chris Curry has died](https://www.bbc.co.uk/news/articles/cw62p1pevy79o)<!-- HN:50864383:end --><!-- HN:50869132:start -->
+* [50869132](https://news.ycombinator.com/item?id=50869132) #17 40 points 17 comments -> [Is Your Son Giving His Computer an Allowance?](https://dennis.text-incubation.com/)<!-- HN:50869132:end -->
