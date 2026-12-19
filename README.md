@@ -74,8 +74,7 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 <!-- HN:50913309:start -->
 * [50913309](https://news.social-protocols.org/stats?id=50913309) #9 7 points 0 comments -> [A Word on Generative AI](https://lowendmac.com/2026/a-word-on-generative-ai/)<!-- HN:50913309:end --><!-- HN:50915655:start -->
 * [50915655](https://news.social-protocols.org/stats?id=50915655) #12 5 points 0 comments -> [ByteDance runs Seedance 2.6 video inference on $30 retired search chips](https://aivideowatch.com/guides/seedance-2-6-pricing-vs-seedance-2-5-and-happywan)<!-- HN:50915655:end --><!-- HN:50915552:start -->
-* [50915552](https://news.social-protocols.org/stats?id=50915552) #21 9 points 2 comments -> [Panel Cutout Dimensions for USB, RJ45, M12, DB9 and XLR Connectors](https://mm7382.github.io/pec-ai-agent-training/connector-panel-cutouts.html)<!-- HN:50915552:end --><!-- HN:50920154:start -->
-* [50920154](https://news.social-protocols.org/stats?id=50920154) #7 8 points 5 comments -> [What Happened to 3dfx](https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/)<!-- HN:50920154:end --><!-- HN:50923923:start -->
+* [50915552](https://news.social-protocols.org/stats?id=50915552) #21 9 points 2 comments -> [Panel Cutout Dimensions for USB, RJ45, M12, DB9 and XLR Connectors](https://mm7382.github.io/pec-ai-agent-training/connector-panel-cutouts.html)<!-- HN:50915552:end --><!-- HN:50923923:start -->
 * [50923923](https://news.social-protocols.org/stats?id=50923923) #29 14 points 8 comments -> [Claude's Constitution](https://www.anthropic.com/constitution)<!-- HN:50923923:end --><!-- HN:50926329:start -->
 * [50926329](https://news.social-protocols.org/stats?id=50926329) #11 51 points 11 comments -> [They're Made Out of Meat](https://web.mit.edu/people/dpolicar/writing/prose/text/thinkingMeat.html)<!-- HN:50926329:end -->
 #### **Thursday, December 17, 2026**
