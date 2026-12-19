@@ -92,4 +92,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [50957468](https://news.social-protocols.org/stats?id=50957468) #17 34 points 3 comments -> [Muse Glimmer 1.5](https://research.meta.ai/blog/muse-glimmer-1-5)<!-- HN:50957468:end -->
 #### **Saturday, December 19, 2026**
 <!-- HN:50909299:start -->
-* [50909299](https://news.social-protocols.org/stats?id=50909299) #18 7 points 1 comments -> [Make More Grayspaces](https://www.lesswrong.com/posts/kJCZFvn5gY5C8nEwJ/make-more-grayspaces)<!-- HN:50909299:end -->
+* [50909299](https://news.social-protocols.org/stats?id=50909299) #18 7 points 1 comments -> [Make More Grayspaces](https://www.lesswrong.com/posts/kJCZFvn5gY5C8nEwJ/make-more-grayspaces)<!-- HN:50909299:end --><!-- HN:50964278:start -->
+* [50964278](https://news.social-protocols.org/stats?id=50964278) #17 20 points 3 comments -> [No Thanks](https://github.com/anthropics/rattle/pull/27)<!-- HN:50964278:end -->
