@@ -43,13 +43,6 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 
 **NOTE**: always check whether a Story is a duplicate or not: this is a very reasonable reason for removal and unfortunately I have no way of automatically determining it in the service!
 
-#### **Sunday, December 13, 2026**
-<!-- HN:50871509:start -->
-* [50871509](https://news.social-protocols.org/stats?id=50871509) #18 4 points 9 comments -> [Cat Petting Simulator – Astra 6.3 Edition](https://dthree.github.io/cat-petting-simluator-2-0/)<!-- HN:50871509:end --><!-- HN:50874821:start -->
-* [50874821](https://news.social-protocols.org/stats?id=50874821) #17 4 points 1 comments -> [All-uncensored-AI: Your own uncensored AI on your computer or phone. One](https://github.com/51bodila/all-uncensored-ai)<!-- HN:50874821:end --><!-- HN:50874344:start -->
-* [50874344](https://news.social-protocols.org/stats?id=50874344) #5 31 points 41 comments -> [Ace Music V1 Flash: Local open weight text to song](https://github.com/ACE-Music/ACE-Music-V1-Flash)<!-- HN:50874344:end --><!-- HN:50879112:start -->
-* [50879112](https://news.social-protocols.org/stats?id=50879112) #26 19 points 4 comments -> [TikTok permanently banned Palestinian-American Hamzah Saadah with 7M followers](https://twitter.com/JimmyJ4thewin/status/2131855610748514452)<!-- HN:50879112:end --><!-- HN:50881264:start -->
-* [50881264](https://news.social-protocols.org/stats?id=50881264) #10 10 points 2 comments -> [Proof of the Dao De Jing 42 Conjecture](https://github.com/yuj1r0/dao42)<!-- HN:50881264:end -->
 #### **Monday, December 14, 2026**
 <!-- HN:50884989:start -->
 * [50884989](https://news.social-protocols.org/stats?id=50884989) #19 18 points 10 comments -> [MIT professors envision a new university to address engineer shortage](https://www.unionleader.com/news/nation-world/mit-professors-envision-a-new-university-to-address-engineer-shortage-f1597b57)<!-- HN:50884989:end --><!-- HN:50886001:start -->

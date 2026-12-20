@@ -87,3 +87,10 @@
 * [50868371](https://news.ycombinator.com/item?id=50868371) #7 14 points 2 comments -> [I looked at 767 YC startups](https://chrystianschutz.com/blog/yc-767-startups/)<!-- HN:50868371:end --><!-- HN:50864383:start -->
 * [50864383](https://news.ycombinator.com/item?id=50864383) #13 36 points 1 comments -> [Acorn Computers co-founder Chris Curry has died](https://www.bbc.co.uk/news/articles/cw62p1pevy79o)<!-- HN:50864383:end --><!-- HN:50869132:start -->
 * [50869132](https://news.ycombinator.com/item?id=50869132) #17 40 points 17 comments -> [Is Your Son Giving His Computer an Allowance?](https://dennis.text-incubation.com/)<!-- HN:50869132:end -->
+#### **Sunday, December 13, 2026**
+<!-- HN:50871509:start -->
+* [50871509](https://news.ycombinator.com/item?id=50871509) #18 4 points 9 comments -> [Cat Petting Simulator – Astra 6.3 Edition](https://dthree.github.io/cat-petting-simluator-2-0/)<!-- HN:50871509:end --><!-- HN:50874821:start -->
+* [50874821](https://news.ycombinator.com/item?id=50874821) #17 4 points 1 comments -> [All-uncensored-AI: Your own uncensored AI on your computer or phone. One](https://github.com/51bodila/all-uncensored-ai)<!-- HN:50874821:end --><!-- HN:50874344:start -->
+* [50874344](https://news.ycombinator.com/item?id=50874344) #5 31 points 41 comments -> [Ace Music V1 Flash: Local open weight text to song](https://github.com/ACE-Music/ACE-Music-V1-Flash)<!-- HN:50874344:end --><!-- HN:50879112:start -->
+* [50879112](https://news.ycombinator.com/item?id=50879112) #26 19 points 4 comments -> [TikTok permanently banned Palestinian-American Hamzah Saadah with 7M followers](https://twitter.com/JimmyJ4thewin/status/2131855610748514452)<!-- HN:50879112:end --><!-- HN:50881264:start -->
+* [50881264](https://news.ycombinator.com/item?id=50881264) #10 10 points 2 comments -> [Proof of the Dao De Jing 42 Conjecture](https://github.com/yuj1r0/dao42)<!-- HN:50881264:end -->
