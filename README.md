@@ -91,5 +91,4 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 #### **Monday, December 21, 2026**
 <!-- HN:50984437:start -->
 * [50984437](https://news.social-protocols.org/stats?id=50984437) #28 4 points 1 comments -> [Pink Noise Cleans Your Brain During Sleep](https://health-signals-report.blogspot.com/2026/12/how-pink-noise-cleans-your-brain-sleep-mit-discovery.html)<!-- HN:50984437:end --><!-- HN:50984133:start -->
-* [50984133](https://news.social-protocols.org/stats?id=50984133) #26 175 points 105 comments -> [OpenAI halts AI experiment after agents begin pursuing own goals](https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/)<!-- HN:50984133:end --><!-- HN:50989800:start -->
-* [50989800](https://news.social-protocols.org/stats?id=50989800) #5 11 points 9 comments -> [The Voynich Manuscript: What we tried so far](https://science.caseyhandmer.com/voynich/)<!-- HN:50989800:end -->
+* [50984133](https://news.social-protocols.org/stats?id=50984133) #26 175 points 105 comments -> [OpenAI halts AI experiment after agents begin pursuing own goals](https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/)<!-- HN:50984133:end -->
