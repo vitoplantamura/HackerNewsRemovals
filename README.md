@@ -88,3 +88,6 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [50979814](https://news.social-protocols.org/stats?id=50979814) #25 8 points 1 comments -> [No Thanks](https://github.com/anthropics/rattle/pull/27)<!-- HN:50979814:end --><!-- HN:50981108:start -->
 * [50981108](https://news.social-protocols.org/stats?id=50981108) #24 9 points 1 comments -> [My Thoughts on the Rust Rewrite of Postgres](https://philippemnoel.posthaven.com/my-thoughts-on-the-rust-rewrite-of-postgres)<!-- HN:50981108:end --><!-- HN:50982662:start -->
 * [50982662](https://news.social-protocols.org/stats?id=50982662) #10 11 points 4 comments -> [Anthropic's Rattle Language Architecture Systematically Bricks ML Work](https://macintog.github.io/rattle-ml-audit/)<!-- HN:50982662:end -->
+#### **Monday, December 21, 2026**
+<!-- HN:50984437:start -->
+* [50984437](https://news.social-protocols.org/stats?id=50984437) #28 4 points 1 comments -> [Pink Noise Cleans Your Brain During Sleep](https://health-signals-report.blogspot.com/2026/12/how-pink-noise-cleans-your-brain-sleep-mit-discovery.html)<!-- HN:50984437:end -->
