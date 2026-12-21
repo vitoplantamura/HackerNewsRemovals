@@ -90,4 +90,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [50982662](https://news.social-protocols.org/stats?id=50982662) #10 11 points 4 comments -> [Anthropic's Rattle Language Architecture Systematically Bricks ML Work](https://macintog.github.io/rattle-ml-audit/)<!-- HN:50982662:end -->
 #### **Monday, December 21, 2026**
 <!-- HN:50984437:start -->
-* [50984437](https://news.social-protocols.org/stats?id=50984437) #28 4 points 1 comments -> [Pink Noise Cleans Your Brain During Sleep](https://health-signals-report.blogspot.com/2026/12/how-pink-noise-cleans-your-brain-sleep-mit-discovery.html)<!-- HN:50984437:end -->
+* [50984437](https://news.social-protocols.org/stats?id=50984437) #28 4 points 1 comments -> [Pink Noise Cleans Your Brain During Sleep](https://health-signals-report.blogspot.com/2026/12/how-pink-noise-cleans-your-brain-sleep-mit-discovery.html)<!-- HN:50984437:end --><!-- HN:50984133:start -->
+* [50984133](https://news.social-protocols.org/stats?id=50984133) #26 175 points 105 comments -> [OpenAI halts AI experiment after agents begin pursuing own goals](https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/)<!-- HN:50984133:end -->
