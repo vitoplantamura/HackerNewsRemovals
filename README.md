@@ -93,4 +93,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [50996185](https://news.social-protocols.org/stats?id=50996185) #19 5 points 2 comments -> [Claude Opus 5.6 Becomes the Highest-Scoring Model on Artificial Analysis](https://artificialanalysis.ai/models/claude-opus-5-6)<!-- HN:50996185:end --><!-- HN:50997045:start -->
 * [50997045](https://news.social-protocols.org/stats?id=50997045) #20 22 points 5 comments -> [Dario wants to ban consumer GPUs with more than 16GB of VRAM](https://twitter.com/sudoingX/status/2134835761371607123)<!-- HN:50997045:end --><!-- HN:50995436:start -->
 * [50995436](https://news.social-protocols.org/stats?id=50995436) #7 169 points 85 comments -> [Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf)<!-- HN:50995436:end -->
-#### **Tuesday, December 22, 2026**
+#### **Tuesday, December 22, 2026**<!-- HN:50997088:start -->
+* [50997088](https://news.social-protocols.org/stats?id=50997088) #6 777 points 2 comments -> [Don't cancel your subscriptions, open-source your traces](https://www.jonat.li/writing/share-your-traces)<!-- HN:50997088:end -->
