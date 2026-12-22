@@ -43,10 +43,6 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 
 **NOTE**: always check whether a Story is a duplicate or not: this is a very reasonable reason for removal and unfortunately I have no way of automatically determining it in the service!
 
-#### **Tuesday, December 15, 2026**
-<!-- HN:50866993:start -->
-* [50866993](https://news.social-protocols.org/stats?id=50866993) #2 79 points 32 comments -> [Why the Vulnerability Flood Is 40 Years of Willful Technical Debt](https://ieeexplore.ieee.org/document/11839121)<!-- HN:50866993:end --><!-- HN:50905945:start -->
-* [50905945](https://news.social-protocols.org/stats?id=50905945) #26 88 points 48 comments -> [Beal's Conjecture has been solved by OpenAI [pdf]](https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf)<!-- HN:50905945:end -->
 #### **Wednesday, December 16, 2026**
 <!-- HN:50913309:start -->
 * [50913309](https://news.social-protocols.org/stats?id=50913309) #9 7 points 0 comments -> [A Word on Generative AI](https://lowendmac.com/2026/a-word-on-generative-ai/)<!-- HN:50913309:end --><!-- HN:50915655:start -->
