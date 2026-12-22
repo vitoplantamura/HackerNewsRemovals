@@ -95,4 +95,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [50995436](https://news.social-protocols.org/stats?id=50995436) #7 169 points 85 comments -> [Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf)<!-- HN:50995436:end -->
 #### **Tuesday, December 22, 2026**<!-- HN:50997088:start -->
 * [50997088](https://news.social-protocols.org/stats?id=50997088) #6 777 points 2 comments -> [Don't cancel your subscriptions, open-source your traces](https://www.jonat.li/writing/share-your-traces)<!-- HN:50997088:end --><!-- HN:51014014:start -->
-* [51014014](https://news.social-protocols.org/stats?id=51014014) #13 34 points 8 comments -> [The NSF wants to fast-track PhDs](https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12)<!-- HN:51014014:end -->
+* [51014014](https://news.social-protocols.org/stats?id=51014014) #13 34 points 8 comments -> [The NSF wants to fast-track PhDs](https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12)<!-- HN:51014014:end --><!-- HN:51015292:start -->
+* [51015292](https://news.social-protocols.org/stats?id=51015292) #28 6 points 0 comments -> [Reinstated My Guestbook After 20 Years](https://susam.net/reinstated-guestbook.html)<!-- HN:51015292:end -->
