@@ -92,4 +92,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [51015292](https://news.social-protocols.org/stats?id=51015292) #28 6 points 0 comments -> [Reinstated My Guestbook After 20 Years](https://susam.net/reinstated-guestbook.html)<!-- HN:51015292:end --><!-- HN:51015244:start -->
 * [51015244](https://news.social-protocols.org/stats?id=51015244) #22 9 points 2 comments -> [Shell](https://shell.app/)<!-- HN:51015244:end -->
 #### **Wednesday, December 23, 2026**<!-- HN:51016998:start -->
-* [51016998](https://news.social-protocols.org/stats?id=51016998) #27 5 points 0 comments -> [Show HN: 10s offline scanner for secrets leaked into Cursor/Claude Code logs](https://tools.imuxuan.com/agent-leak-scan/)<!-- HN:51016998:end -->
+* [51016998](https://news.social-protocols.org/stats?id=51016998) #27 5 points 0 comments -> [Show HN: 10s offline scanner for secrets leaked into Cursor/Claude Code logs](https://tools.imuxuan.com/agent-leak-scan/)<!-- HN:51016998:end --><!-- HN:51018462:start -->
+* [51018462](https://news.social-protocols.org/stats?id=51018462) #13 6 points 4 comments -> [Claude's constitution – Our vision for Claude's character](https://www.anthropic.com/constitution)<!-- HN:51018462:end -->
