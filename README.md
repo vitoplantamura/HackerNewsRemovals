@@ -98,3 +98,6 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [51014014](https://news.social-protocols.org/stats?id=51014014) #13 34 points 8 comments -> [The NSF wants to fast-track PhDs](https://cen.acs.org/education/graduate-education/nsf-fast-track-phd-stem/104/web/2026/12)<!-- HN:51014014:end --><!-- HN:51015292:start -->
 * [51015292](https://news.social-protocols.org/stats?id=51015292) #28 6 points 0 comments -> [Reinstated My Guestbook After 20 Years](https://susam.net/reinstated-guestbook.html)<!-- HN:51015292:end --><!-- HN:51015244:start -->
 * [51015244](https://news.social-protocols.org/stats?id=51015244) #22 9 points 2 comments -> [Shell](https://shell.app/)<!-- HN:51015244:end -->
+#### **Wednesday, December 23, 2026**
+<!-- HN:51014069:start -->
+* [51014069](https://news.social-protocols.org/stats?id=51014069) #29 51 points 40 comments -> [BOOX Picco](https://shop.boox.com/products/picco)<!-- HN:51014069:end -->
