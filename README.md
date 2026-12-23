@@ -93,4 +93,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [51015244](https://news.social-protocols.org/stats?id=51015244) #22 9 points 2 comments -> [Shell](https://shell.app/)<!-- HN:51015244:end -->
 #### **Wednesday, December 23, 2026**<!-- HN:51016998:start -->
 * [51016998](https://news.social-protocols.org/stats?id=51016998) #27 5 points 0 comments -> [Show HN: 10s offline scanner for secrets leaked into Cursor/Claude Code logs](https://tools.imuxuan.com/agent-leak-scan/)<!-- HN:51016998:end --><!-- HN:51018462:start -->
-* [51018462](https://news.social-protocols.org/stats?id=51018462) #13 6 points 4 comments -> [Claude's constitution – Our vision for Claude's character](https://www.anthropic.com/constitution)<!-- HN:51018462:end -->
+* [51018462](https://news.social-protocols.org/stats?id=51018462) #13 6 points 4 comments -> [Claude's constitution – Our vision for Claude's character](https://www.anthropic.com/constitution)<!-- HN:51018462:end --><!-- HN:51018687:start -->
+* [51018687](https://news.social-protocols.org/stats?id=51018687) #23 4 points 1 comments -> [Did humanity just start a war with an alien race?](https://okossa.com/the-wedding-openai-called-off-7da2b596fa64)<!-- HN:51018687:end -->
