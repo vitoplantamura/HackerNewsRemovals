@@ -114,3 +114,10 @@
 <!-- HN:50866993:start -->
 * [50866993](https://news.ycombinator.com/item?id=50866993) #2 79 points 32 comments -> [Why the Vulnerability Flood Is 40 Years of Willful Technical Debt](https://ieeexplore.ieee.org/document/11839121)<!-- HN:50866993:end --><!-- HN:50905945:start -->
 * [50905945](https://news.ycombinator.com/item?id=50905945) #26 88 points 48 comments -> [Beal's Conjecture has been solved by OpenAI [pdf]](https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf)<!-- HN:50905945:end -->
+#### **Wednesday, December 16, 2026**
+<!-- HN:50913309:start -->
+* [50913309](https://news.ycombinator.com/item?id=50913309) #9 7 points 0 comments -> [A Word on Generative AI](https://lowendmac.com/2026/a-word-on-generative-ai/)<!-- HN:50913309:end --><!-- HN:50915655:start -->
+* [50915655](https://news.ycombinator.com/item?id=50915655) #12 5 points 0 comments -> [ByteDance runs Seedance 2.6 video inference on $30 retired search chips](https://aivideowatch.com/guides/seedance-2-6-pricing-vs-seedance-2-5-and-happywan)<!-- HN:50915655:end --><!-- HN:50915552:start -->
+* [50915552](https://news.ycombinator.com/item?id=50915552) #21 9 points 2 comments -> [Panel Cutout Dimensions for USB, RJ45, M12, DB9 and XLR Connectors](https://mm7382.github.io/pec-ai-agent-training/connector-panel-cutouts.html)<!-- HN:50915552:end --><!-- HN:50923923:start -->
+* [50923923](https://news.ycombinator.com/item?id=50923923) #29 14 points 8 comments -> [Claude's Constitution](https://www.anthropic.com/constitution)<!-- HN:50923923:end --><!-- HN:50926329:start -->
+* [50926329](https://news.ycombinator.com/item?id=50926329) #11 51 points 11 comments -> [They're Made Out of Meat](https://web.mit.edu/people/dpolicar/writing/prose/text/thinkingMeat.html)<!-- HN:50926329:end -->
