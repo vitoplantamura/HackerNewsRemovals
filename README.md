@@ -43,13 +43,6 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 
 **NOTE**: always check whether a Story is a duplicate or not: this is a very reasonable reason for removal and unfortunately I have no way of automatically determining it in the service!
 
-#### **Thursday, December 17, 2026**
-<!-- HN:50935665:start -->
-* [50935665](https://news.social-protocols.org/stats?id=50935665) #6 79 points 89 comments -> [Thailand to charge $13 entry fee](https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists)<!-- HN:50935665:end --><!-- HN:50938426:start -->
-* [50938426](https://news.social-protocols.org/stats?id=50938426) #10 20 points 6 comments -> [Cloudflare warrant cannary last updated 2024](https://www.cloudflare.com/transparency/rss.xml)<!-- HN:50938426:end --><!-- HN:50939643:start -->
-* [50939643](https://news.social-protocols.org/stats?id=50939643) #4 74 points 10 comments -> [Mistral 5 Flash](https://docs.mistral.ai/models/mistral-5-flash)<!-- HN:50939643:end --><!-- HN:50937919:start -->
-* [50937919](https://news.social-protocols.org/stats?id=50937919) #19 299 points 90 comments -> [Mistral 5 Flash and Nano](https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7)<!-- HN:50937919:end --><!-- HN:50939470:start -->
-* [50939470](https://news.social-protocols.org/stats?id=50939470) #10 74 points 3 comments -> [A newly discovered material superconducts at a record-breaking 0°C](https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c)<!-- HN:50939470:end -->
 #### **Friday, December 18, 2026**
 <!-- HN:50947831:start -->
 * [50947831](https://news.social-protocols.org/stats?id=50947831) #5 22 points 4 comments -> [The Hacker News Field Sabotage Manual](https://ajaychavda.com/blog/hacker-news-field-sabotage-manual)<!-- HN:50947831:end --><!-- HN:50949528:start -->

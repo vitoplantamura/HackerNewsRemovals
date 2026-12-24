@@ -121,3 +121,10 @@
 * [50915552](https://news.ycombinator.com/item?id=50915552) #21 9 points 2 comments -> [Panel Cutout Dimensions for USB, RJ45, M12, DB9 and XLR Connectors](https://mm7382.github.io/pec-ai-agent-training/connector-panel-cutouts.html)<!-- HN:50915552:end --><!-- HN:50923923:start -->
 * [50923923](https://news.ycombinator.com/item?id=50923923) #29 14 points 8 comments -> [Claude's Constitution](https://www.anthropic.com/constitution)<!-- HN:50923923:end --><!-- HN:50926329:start -->
 * [50926329](https://news.ycombinator.com/item?id=50926329) #11 51 points 11 comments -> [They're Made Out of Meat](https://web.mit.edu/people/dpolicar/writing/prose/text/thinkingMeat.html)<!-- HN:50926329:end -->
+#### **Thursday, December 17, 2026**
+<!-- HN:50935665:start -->
+* [50935665](https://news.ycombinator.com/item?id=50935665) #6 79 points 89 comments -> [Thailand to charge $13 entry fee](https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists)<!-- HN:50935665:end --><!-- HN:50938426:start -->
+* [50938426](https://news.ycombinator.com/item?id=50938426) #10 20 points 6 comments -> [Cloudflare warrant cannary last updated 2024](https://www.cloudflare.com/transparency/rss.xml)<!-- HN:50938426:end --><!-- HN:50939643:start -->
+* [50939643](https://news.ycombinator.com/item?id=50939643) #4 74 points 10 comments -> [Mistral 5 Flash](https://docs.mistral.ai/models/mistral-5-flash)<!-- HN:50939643:end --><!-- HN:50937919:start -->
+* [50937919](https://news.ycombinator.com/item?id=50937919) #19 299 points 90 comments -> [Mistral 5 Flash and Nano](https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7)<!-- HN:50937919:end --><!-- HN:50939470:start -->
+* [50939470](https://news.ycombinator.com/item?id=50939470) #10 74 points 3 comments -> [A newly discovered material superconducts at a record-breaking 0°C](https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c)<!-- HN:50939470:end -->
