@@ -93,3 +93,6 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [51025680](https://news.social-protocols.org/stats?id=51025680) #6 16 points 6 comments -> [Why Nobody Can Find a New Job](https://www.derekthompson.org/p/why-nobody-you-know-can-find-a-new)<!-- HN:51025680:end --><!-- HN:51026544:start -->
 * [51026544](https://news.social-protocols.org/stats?id=51026544) #27 4 points 3 comments -> [Jobs That AI Will Take over First (Is Yours on the List?)](https://upperclasscareer.com/15-jobs-at-high-risk-of-ai-is-yours-on-the-list/)<!-- HN:51026544:end --><!-- HN:51027369:start -->
 * [51027369](https://news.social-protocols.org/stats?id=51027369) #18 115 points 102 comments -> [Auditors Got a Peek Inside Anthropic. They Came Away Spooked](https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/)<!-- HN:51027369:end -->
+#### **Thursday, December 24, 2026**
+<!-- HN:51033881:start -->
+* [51033881](https://news.social-protocols.org/stats?id=51033881) #23 10 points 2 comments -> [OpenAI, Meta executives hire astrologers and witches to gain an edge in AI race](https://www.firstpost.com/tech/openai-meta-executives-hire-astrologers-and-witches-to-gain-an-edge-in-ai-race-report-14068491.html)<!-- HN:51033881:end -->
