@@ -95,4 +95,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [51042366](https://news.social-protocols.org/stats?id=51042366) #12 8 points 0 comments -> [Nvidia chips found in Iranian drones used against U.S. forces](https://coldwar2.org/report-nvidia-chips-found-in/)<!-- HN:51042366:end -->
 #### **Friday, December 25, 2026**
 <!-- HN:51045715:start -->
-* [51045715](https://news.social-protocols.org/stats?id=51045715) #17 5 points 2 comments -> [Apocalypse Warning System](https://apocalypse.watch/)<!-- HN:51045715:end -->
+* [51045715](https://news.social-protocols.org/stats?id=51045715) #17 5 points 2 comments -> [Apocalypse Warning System](https://apocalypse.watch/)<!-- HN:51045715:end --><!-- HN:51047450:start -->
+* [51047450](https://news.social-protocols.org/stats?id=51047450) #5 10 points 3 comments -> [You Are in a Simulation](https://simulation.segfaulte.com/)<!-- HN:51047450:end -->
