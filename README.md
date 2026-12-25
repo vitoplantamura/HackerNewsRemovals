@@ -96,4 +96,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 #### **Friday, December 25, 2026**
 <!-- HN:51045715:start -->
 * [51045715](https://news.social-protocols.org/stats?id=51045715) #17 5 points 2 comments -> [Apocalypse Warning System](https://apocalypse.watch/)<!-- HN:51045715:end --><!-- HN:51047450:start -->
-* [51047450](https://news.social-protocols.org/stats?id=51047450) #5 10 points 3 comments -> [You Are in a Simulation](https://simulation.segfaulte.com/)<!-- HN:51047450:end -->
+* [51047450](https://news.social-protocols.org/stats?id=51047450) #5 10 points 3 comments -> [You Are in a Simulation](https://simulation.segfaulte.com/)<!-- HN:51047450:end --><!-- HN:51049178:start -->
+* [51049178](https://news.social-protocols.org/stats?id=51049178) #3 133 points 2 comments -> [Ruby 4.1.0 Released](https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/)<!-- HN:51049178:end -->
