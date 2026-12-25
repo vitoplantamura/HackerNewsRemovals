@@ -93,3 +93,6 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [51036267](https://news.social-protocols.org/stats?id=51036267) #21 568 points 4 comments -> [Meta Glasses Banned in the Netherlands](https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602)<!-- HN:51036267:end --><!-- HN:51038772:start -->
 * [51038772](https://news.social-protocols.org/stats?id=51038772) #23 5 points 1 comments -> [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0)<!-- HN:51038772:end --><!-- HN:51042366:start -->
 * [51042366](https://news.social-protocols.org/stats?id=51042366) #12 8 points 0 comments -> [Nvidia chips found in Iranian drones used against U.S. forces](https://coldwar2.org/report-nvidia-chips-found-in/)<!-- HN:51042366:end -->
+#### **Friday, December 25, 2026**
+<!-- HN:51045715:start -->
+* [51045715](https://news.social-protocols.org/stats?id=51045715) #17 5 points 2 comments -> [Apocalypse Warning System](https://apocalypse.watch/)<!-- HN:51045715:end -->
