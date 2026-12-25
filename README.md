@@ -43,12 +43,6 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 
 **NOTE**: always check whether a Story is a duplicate or not: this is a very reasonable reason for removal and unfortunately I have no way of automatically determining it in the service!
 
-#### **Friday, December 18, 2026**
-<!-- HN:50947831:start -->
-* [50947831](https://news.social-protocols.org/stats?id=50947831) #5 22 points 4 comments -> [The Hacker News Field Sabotage Manual](https://ajaychavda.com/blog/hacker-news-field-sabotage-manual)<!-- HN:50947831:end --><!-- HN:50949528:start -->
-* [50949528](https://news.social-protocols.org/stats?id=50949528) #6 9 points 3 comments -> [Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep](https://valuationvertigo.com/map)<!-- HN:50949528:end --><!-- HN:50951007:start -->
-* [50951007](https://news.social-protocols.org/stats?id=50951007) #18 7 points 5 comments -> [Show HN: I built a calendar where to-do list is part of the event](https://apps.apple.com/ph/app/daily-planner-zesfy/id6479947874)<!-- HN:50951007:end --><!-- HN:50957468:start -->
-* [50957468](https://news.social-protocols.org/stats?id=50957468) #17 34 points 3 comments -> [Muse Glimmer 1.5](https://research.meta.ai/blog/muse-glimmer-1-5)<!-- HN:50957468:end -->
 #### **Saturday, December 19, 2026**
 <!-- HN:50909299:start -->
 * [50909299](https://news.social-protocols.org/stats?id=50909299) #18 7 points 1 comments -> [Make More Grayspaces](https://www.lesswrong.com/posts/kJCZFvn5gY5C8nEwJ/make-more-grayspaces)<!-- HN:50909299:end --><!-- HN:50964278:start -->
