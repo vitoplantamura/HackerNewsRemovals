@@ -97,4 +97,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [51050863](https://news.social-protocols.org/stats?id=51050863) #22 14 points 1 comments -> [A proposal for a new KDE design system](https://thelibre.news/a-proposal-for-a-new-kde-styling-system/)<!-- HN:51050863:end -->
 #### **Saturday, December 26, 2026**
 <!-- HN:51056397:start -->
-* [51056397](https://news.social-protocols.org/stats?id=51056397) #16 4 points 0 comments -> [How to influence your coworker's agents](https://sitong.dev/writing/how-to-influence-your-coworkers-agents/)<!-- HN:51056397:end -->
+* [51056397](https://news.social-protocols.org/stats?id=51056397) #16 4 points 0 comments -> [How to influence your coworker's agents](https://sitong.dev/writing/how-to-influence-your-coworkers-agents/)<!-- HN:51056397:end --><!-- HN:51059162:start -->
+* [51059162](https://news.social-protocols.org/stats?id=51059162) #23 4 points 1 comments -> [One flipped bit on a 1979 Soviet interface sent a Russian missile into Finland](https://100toolkit.com/blog/kh101-finland/)<!-- HN:51059162:end -->
