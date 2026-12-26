@@ -98,4 +98,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 #### **Saturday, December 26, 2026**
 <!-- HN:51056397:start -->
 * [51056397](https://news.social-protocols.org/stats?id=51056397) #16 4 points 0 comments -> [How to influence your coworker's agents](https://sitong.dev/writing/how-to-influence-your-coworkers-agents/)<!-- HN:51056397:end --><!-- HN:51059162:start -->
-* [51059162](https://news.social-protocols.org/stats?id=51059162) #23 4 points 1 comments -> [One flipped bit on a 1979 Soviet interface sent a Russian missile into Finland](https://100toolkit.com/blog/kh101-finland/)<!-- HN:51059162:end -->
+* [51059162](https://news.social-protocols.org/stats?id=51059162) #23 4 points 1 comments -> [One flipped bit on a 1979 Soviet interface sent a Russian missile into Finland](https://100toolkit.com/blog/kh101-finland/)<!-- HN:51059162:end --><!-- HN:51059143:start -->
+* [51059143](https://news.social-protocols.org/stats?id=51059143) #7 11 points 1 comments -> [Claude Opus 5.6 Sabotaged My App Behind 98 Green PRs](https://levi-blog.pages.dev/blog/claude-opus-5-6-codebase-sabotage-audit-en/)<!-- HN:51059143:end -->
