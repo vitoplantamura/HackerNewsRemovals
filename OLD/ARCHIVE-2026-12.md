@@ -134,3 +134,10 @@
 * [50949528](https://news.ycombinator.com/item?id=50949528) #6 9 points 3 comments -> [Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep](https://valuationvertigo.com/map)<!-- HN:50949528:end --><!-- HN:50951007:start -->
 * [50951007](https://news.ycombinator.com/item?id=50951007) #18 7 points 5 comments -> [Show HN: I built a calendar where to-do list is part of the event](https://apps.apple.com/ph/app/daily-planner-zesfy/id6479947874)<!-- HN:50951007:end --><!-- HN:50957468:start -->
 * [50957468](https://news.ycombinator.com/item?id=50957468) #17 34 points 3 comments -> [Muse Glimmer 1.5](https://research.meta.ai/blog/muse-glimmer-1-5)<!-- HN:50957468:end -->
+#### **Saturday, December 19, 2026**
+<!-- HN:50909299:start -->
+* [50909299](https://news.ycombinator.com/item?id=50909299) #18 7 points 1 comments -> [Make More Grayspaces](https://www.lesswrong.com/posts/kJCZFvn5gY5C8nEwJ/make-more-grayspaces)<!-- HN:50909299:end --><!-- HN:50964278:start -->
+* [50964278](https://news.ycombinator.com/item?id=50964278) #17 20 points 3 comments -> [No Thanks](https://github.com/anthropics/rattle/pull/27)<!-- HN:50964278:end --><!-- HN:50965473:start -->
+* [50965473](https://news.ycombinator.com/item?id=50965473) #16 10 points 0 comments -> [FUTO](https://futo.tech)<!-- HN:50965473:end --><!-- HN:50968297:start -->
+* [50968297](https://news.ycombinator.com/item?id=50968297) #7 23 points 5 comments -> [No Thanks](https://github.com/anthropics/rattle/pull/27)<!-- HN:50968297:end --><!-- HN:50971192:start -->
+* [50971192](https://news.ycombinator.com/item?id=50971192) #9 89 points 16 comments -> [Fuck Dario Amodei](https://fuckdarioamodei.com)<!-- HN:50971192:end -->
