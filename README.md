@@ -95,3 +95,6 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [51050732](https://news.social-protocols.org/stats?id=51050732) #22 10 points 5 comments -> [$200 Snapdragon C (ARM) Laptop 4GB/128GB](https://www.walmart.com/ip/OmniBook-3-16-4-128-QC/20663463409)<!-- HN:51050732:end --><!-- HN:51049653:start -->
 * [51049653](https://news.social-protocols.org/stats?id=51049653) #15 65 points 2 comments -> [What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4](https://codewithrails.com/blog/ruby-4-1-whats-new/)<!-- HN:51049653:end --><!-- HN:51050863:start -->
 * [51050863](https://news.social-protocols.org/stats?id=51050863) #22 14 points 1 comments -> [A proposal for a new KDE design system](https://thelibre.news/a-proposal-for-a-new-kde-styling-system/)<!-- HN:51050863:end -->
+#### **Saturday, December 26, 2026**
+<!-- HN:51056397:start -->
+* [51056397](https://news.social-protocols.org/stats?id=51056397) #16 4 points 0 comments -> [How to influence your coworker's agents](https://sitong.dev/writing/how-to-influence-your-coworkers-agents/)<!-- HN:51056397:end -->
