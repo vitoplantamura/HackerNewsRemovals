@@ -93,8 +93,7 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [51061201](https://news.social-protocols.org/stats?id=51061201) #17 30 points 14 comments -> [One Flipped Bit Sent Russian Missile into Finland](https://100toolkit.com/blog/kh101-finland/)<!-- HN:51061201:end --><!-- HN:51065739:start -->
 * [51065739](https://news.social-protocols.org/stats?id=51065739) #17 11 points 4 comments -> [Why biology won't fall to AI the way math did](https://bartkolendowski.com/writing/biology-is-not-math.html)<!-- HN:51065739:end -->
 #### **Sunday, December 27, 2026**
-<!-- HN:51067754:start -->
-* [51067754](https://news.social-protocols.org/stats?id=51067754) #15 24 points 41 comments -> [Can AI Do Your Taxes? Not Quite Yet](https://blog.colelabs.dev/posts/irs-solving-part1/)<!-- HN:51067754:end --><!-- HN:51068337:start -->
+<!-- HN:51068337:start -->
 * [51068337](https://news.social-protocols.org/stats?id=51068337) #21 6 points 1 comments -> [Made a tiny hosting and mail panel for 256-512MB VPS boxes](https://github.com/goigarg/shivpanel)<!-- HN:51068337:end --><!-- HN:51068444:start -->
 * [51068444](https://news.social-protocols.org/stats?id=51068444) #23 7 points 1 comments -> [We Will Love 2027](https://wewilllove2027.com/)<!-- HN:51068444:end --><!-- HN:51069581:start -->
 * [51069581](https://news.social-protocols.org/stats?id=51069581) #2 16 points 7 comments -> [Nvidia GPUs and foundation models are obsolete](https://momandpop.network/posts/nvidia-is-obsolete-local-ai/)<!-- HN:51069581:end --><!-- HN:51037440:start -->
