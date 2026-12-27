@@ -43,20 +43,6 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 
 **NOTE**: always check whether a Story is a duplicate or not: this is a very reasonable reason for removal and unfortunately I have no way of automatically determining it in the service!
 
-#### **Sunday, December 20, 2026**
-<!-- HN:50972351:start -->
-* [50972351](https://news.social-protocols.org/stats?id=50972351) #21 81 points 1 comments -> [OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ](https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026)<!-- HN:50972351:end --><!-- HN:50908800:start -->
-* [50908800](https://news.social-protocols.org/stats?id=50908800) #21 73 points 15 comments -> [The Core Math Behind Transformers Was Invented in Soviet Georgia](https://valeman.medium.com/the-core-math-behind-transformers-was-not-invented-at-google-it-was-published-53-years-earlier-in-a07b44f37e01)<!-- HN:50908800:end --><!-- HN:50908720:start -->
-* [50908720](https://news.social-protocols.org/stats?id=50908720) #30 93 points 22 comments -> [The Law of Leaky Abstractions (2002)](https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/)<!-- HN:50908720:end --><!-- HN:50939041:start -->
-* [50939041](https://news.social-protocols.org/stats?id=50939041) #23 3 points 0 comments -> [A Cheating Scandal at the World Stone Skimming Championship](https://www.espn.com/olympics/story/_/id/50782502/world-stone-skimming-championship-cheating-scandal)<!-- HN:50939041:end --><!-- HN:50973739:start -->
-* [50973739](https://news.social-protocols.org/stats?id=50973739) #14 7 points 2 comments -> [What If Friday Night Was Anthropic's Move 37?](https://www.mdshare.online/s/9yhwjV1M1Ie1WGbYl_ZIy)<!-- HN:50973739:end --><!-- HN:50972876:start -->
-* [50972876](https://news.social-protocols.org/stats?id=50972876) #10 455 points 210 comments -> [Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash)<!-- HN:50972876:end --><!-- HN:50977090:start -->
-* [50977090](https://news.social-protocols.org/stats?id=50977090) #19 6 points 0 comments -> [Datasette-Enrichments-Re2 0.2a0](https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/)<!-- HN:50977090:end --><!-- HN:50977413:start -->
-* [50977413](https://news.social-protocols.org/stats?id=50977413) #11 4 points 3 comments -> [You Can Tell](https://asciipr0n.com/bonnie/art.html)<!-- HN:50977413:end --><!-- HN:50979008:start -->
-* [50979008](https://news.social-protocols.org/stats?id=50979008) #21 13 points 3 comments -> [Moral Deskilling: How AI Weakens the People Who Decide](https://smarterarticles.co.uk/moral-deskilling-how-ai-quietly-weakens-the-people-who-decide)<!-- HN:50979008:end --><!-- HN:50979814:start -->
-* [50979814](https://news.social-protocols.org/stats?id=50979814) #25 8 points 1 comments -> [No Thanks](https://github.com/anthropics/rattle/pull/27)<!-- HN:50979814:end --><!-- HN:50981108:start -->
-* [50981108](https://news.social-protocols.org/stats?id=50981108) #24 9 points 1 comments -> [My Thoughts on the Rust Rewrite of Postgres](https://philippemnoel.posthaven.com/my-thoughts-on-the-rust-rewrite-of-postgres)<!-- HN:50981108:end --><!-- HN:50982662:start -->
-* [50982662](https://news.social-protocols.org/stats?id=50982662) #10 11 points 4 comments -> [Anthropic's Rattle Language Architecture Systematically Bricks ML Work](https://macintog.github.io/rattle-ml-audit/)<!-- HN:50982662:end -->
 #### **Monday, December 21, 2026**
 <!-- HN:50984437:start -->
 * [50984437](https://news.social-protocols.org/stats?id=50984437) #28 4 points 1 comments -> [Pink Noise Cleans Your Brain During Sleep](https://health-signals-report.blogspot.com/2026/12/how-pink-noise-cleans-your-brain-sleep-mit-discovery.html)<!-- HN:50984437:end --><!-- HN:50984133:start -->
