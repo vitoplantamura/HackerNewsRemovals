@@ -92,3 +92,6 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [51060978](https://news.social-protocols.org/stats?id=51060978) #13 28 points 40 comments -> [German voice actors who fear being dubbed out of existence by AI](https://www.bbc.com/news/articles/c3rrr5gdreveo)<!-- HN:51060978:end --><!-- HN:51061201:start -->
 * [51061201](https://news.social-protocols.org/stats?id=51061201) #17 30 points 14 comments -> [One Flipped Bit Sent Russian Missile into Finland](https://100toolkit.com/blog/kh101-finland/)<!-- HN:51061201:end --><!-- HN:51065739:start -->
 * [51065739](https://news.social-protocols.org/stats?id=51065739) #17 11 points 4 comments -> [Why biology won't fall to AI the way math did](https://bartkolendowski.com/writing/biology-is-not-math.html)<!-- HN:51065739:end -->
+#### **Sunday, December 27, 2026**
+<!-- HN:51067754:start -->
+* [51067754](https://news.social-protocols.org/stats?id=51067754) #15 24 points 41 comments -> [Can AI Do Your Taxes? Not Quite Yet](https://blog.colelabs.dev/posts/irs-solving-part1/)<!-- HN:51067754:end -->
