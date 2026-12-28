@@ -102,4 +102,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [51079959](https://news.social-protocols.org/stats?id=51079959) #17 7 points 1 comments -> [Rust Version 1.101.0 Released](https://lwn.net/Articles/1116414/)<!-- HN:51079959:end --><!-- HN:51079966:start -->
 * [51079966](https://news.social-protocols.org/stats?id=51079966) #7 9 points 4 comments -> [P-256, Workhorse Elliptic Curve, Dies at 29](https://int08h.com/post/p-256-obituary/)<!-- HN:51079966:end --><!-- HN:51080080:start -->
 * [51080080](https://news.social-protocols.org/stats?id=51080080) #12 5 points 0 comments -> [Night Pool Anime Water Simulator](https://scenes.eddietree.xyz/night-pool/)<!-- HN:51080080:end --><!-- HN:51079971:start -->
-* [51079971](https://news.social-protocols.org/stats?id=51079971) #16 7 points 2 comments -> [Yes, P-256 is probably cooked](https://int08h.com/post/how-cooked-are-your-keys/)<!-- HN:51079971:end -->
+* [51079971](https://news.social-protocols.org/stats?id=51079971) #16 7 points 2 comments -> [Yes, P-256 is probably cooked](https://int08h.com/post/how-cooked-are-your-keys/)<!-- HN:51079971:end --><!-- HN:51038586:start -->
+* [51038586](https://news.social-protocols.org/stats?id=51038586) #16 9 points 2 comments -> [Untitled Parquet Joke](https://blog.leiysky.dev/untitled-parquet-joke/)<!-- HN:51038586:end -->
