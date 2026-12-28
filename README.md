@@ -103,4 +103,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [51079966](https://news.social-protocols.org/stats?id=51079966) #7 9 points 4 comments -> [P-256, Workhorse Elliptic Curve, Dies at 29](https://int08h.com/post/p-256-obituary/)<!-- HN:51079966:end --><!-- HN:51080080:start -->
 * [51080080](https://news.social-protocols.org/stats?id=51080080) #12 5 points 0 comments -> [Night Pool Anime Water Simulator](https://scenes.eddietree.xyz/night-pool/)<!-- HN:51080080:end --><!-- HN:51079971:start -->
 * [51079971](https://news.social-protocols.org/stats?id=51079971) #16 7 points 2 comments -> [Yes, P-256 is probably cooked](https://int08h.com/post/how-cooked-are-your-keys/)<!-- HN:51079971:end --><!-- HN:51080029:start -->
-* [51080029](https://news.social-protocols.org/stats?id=51080029) #18 25 points 12 comments -> [I want my MTV Rewind](https://wantmymtv.org/)<!-- HN:51080029:end -->
+* [51080029](https://news.social-protocols.org/stats?id=51080029) #18 25 points 12 comments -> [I want my MTV Rewind](https://wantmymtv.org/)<!-- HN:51080029:end --><!-- HN:51081563:start -->
+* [51081563](https://news.social-protocols.org/stats?id=51081563) #24 28 points 17 comments -> [‘The elite who are in control do not need to be human,’ says Anthropic engineer](https://xxcancel.com/mgrczyk/status/2136614860826067238)<!-- HN:51081563:end -->
