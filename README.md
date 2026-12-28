@@ -81,8 +81,7 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [51061116](https://news.social-protocols.org/stats?id=51061116) #21 7 points 5 comments -> [If AI is so good, why is no one using it?](https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy)<!-- HN:51061116:end --><!-- HN:51060984:start -->
 * [51060984](https://news.social-protocols.org/stats?id=51060984) #20 10 points 0 comments -> [How lab-made lightning is creating cleaner fertiliser](https://www.bbc.com/future/article/20261210-how-lab-made-lightning-is-creating-cleaner-fertiliser-without-fossil-fuels)<!-- HN:51060984:end --><!-- HN:51060978:start -->
 * [51060978](https://news.social-protocols.org/stats?id=51060978) #13 28 points 40 comments -> [German voice actors who fear being dubbed out of existence by AI](https://www.bbc.com/news/articles/c3rrr5gdreveo)<!-- HN:51060978:end --><!-- HN:51061201:start -->
-* [51061201](https://news.social-protocols.org/stats?id=51061201) #17 30 points 14 comments -> [One Flipped Bit Sent Russian Missile into Finland](https://100toolkit.com/blog/kh101-finland/)<!-- HN:51061201:end --><!-- HN:51065739:start -->
-* [51065739](https://news.social-protocols.org/stats?id=51065739) #17 11 points 4 comments -> [Why biology won't fall to AI the way math did](https://bartkolendowski.com/writing/biology-is-not-math.html)<!-- HN:51065739:end -->
+* [51061201](https://news.social-protocols.org/stats?id=51061201) #17 30 points 14 comments -> [One Flipped Bit Sent Russian Missile into Finland](https://100toolkit.com/blog/kh101-finland/)<!-- HN:51061201:end -->
 #### **Sunday, December 27, 2026**
 <!-- HN:51068337:start -->
 * [51068337](https://news.social-protocols.org/stats?id=51068337) #21 6 points 1 comments -> [Made a tiny hosting and mail panel for 256-512MB VPS boxes](https://github.com/goigarg/shivpanel)<!-- HN:51068337:end --><!-- HN:51068444:start -->
