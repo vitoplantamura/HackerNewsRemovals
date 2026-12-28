@@ -95,3 +95,6 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [51077345](https://news.social-protocols.org/stats?id=51077345) #16 3 points 1 comments -> [The Fred Fish Disks: How Amiga Software Really Spread](https://philreichert.org/read/0254-fred-fish-public-domain-ecosystem.html)<!-- HN:51077345:end --><!-- HN:51077529:start -->
 * [51077529](https://news.social-protocols.org/stats?id=51077529) #27 28 points 4 comments -> [You Had No Taste Before AI](https://matthewsanabria.com/posts/you-had-no-taste-before-ai/)<!-- HN:51077529:end --><!-- HN:51078967:start -->
 * [51078967](https://news.social-protocols.org/stats?id=51078967) #20 23 points 6 comments -> [My framework for AI-free game dev](https://www.joelotter.com/posts/2026/12/ai-free-dev/)<!-- HN:51078967:end -->
+#### **Monday, December 28, 2026**
+<!-- HN:51079887:start -->
+* [51079887](https://news.social-protocols.org/stats?id=51079887) #4 8 points 2 comments -> [Moving from Mullvad VPN to Proton VPN](https://snarky.ca/moving-from-mullvad-vpn-to-proton-vpn/)<!-- HN:51079887:end -->
