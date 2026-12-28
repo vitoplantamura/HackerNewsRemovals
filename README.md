@@ -97,8 +97,7 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [51078967](https://news.social-protocols.org/stats?id=51078967) #20 23 points 6 comments -> [My framework for AI-free game dev](https://www.joelotter.com/posts/2026/12/ai-free-dev/)<!-- HN:51078967:end -->
 #### **Monday, December 28, 2026**
 <!-- HN:51079887:start -->
-* [51079887](https://news.social-protocols.org/stats?id=51079887) #4 8 points 2 comments -> [Moving from Mullvad VPN to Proton VPN](https://snarky.ca/moving-from-mullvad-vpn-to-proton-vpn/)<!-- HN:51079887:end --><!-- HN:51079241:start -->
-* [51079241](https://news.social-protocols.org/stats?id=51079241) #19 64 points 48 comments -> [Anthropic engineer argues Claude should have conditional lethal authority](https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20)<!-- HN:51079241:end --><!-- HN:51079959:start -->
+* [51079887](https://news.social-protocols.org/stats?id=51079887) #4 8 points 2 comments -> [Moving from Mullvad VPN to Proton VPN](https://snarky.ca/moving-from-mullvad-vpn-to-proton-vpn/)<!-- HN:51079887:end --><!-- HN:51079959:start -->
 * [51079959](https://news.social-protocols.org/stats?id=51079959) #17 7 points 1 comments -> [Rust Version 1.101.0 Released](https://lwn.net/Articles/1116414/)<!-- HN:51079959:end --><!-- HN:51079966:start -->
 * [51079966](https://news.social-protocols.org/stats?id=51079966) #7 9 points 4 comments -> [P-256, Workhorse Elliptic Curve, Dies at 29](https://int08h.com/post/p-256-obituary/)<!-- HN:51079966:end --><!-- HN:51080080:start -->
 * [51080080](https://news.social-protocols.org/stats?id=51080080) #12 5 points 0 comments -> [Night Pool Anime Water Simulator](https://scenes.eddietree.xyz/night-pool/)<!-- HN:51080080:end --><!-- HN:51079971:start -->
