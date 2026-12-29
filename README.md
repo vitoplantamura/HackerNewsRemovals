@@ -112,4 +112,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [51093775](https://news.social-protocols.org/stats?id=51093775) #14 10 points 2 comments -> [RedClaw, an open-source red team for AI agents](https://github.com/1clawAI/redclaw)<!-- HN:51093775:end -->
 #### **Tuesday, December 29, 2026**
 <!-- HN:51097847:start -->
-* [51097847](https://news.social-protocols.org/stats?id=51097847) #30 6 points 2 comments -> [Flowentra – Better than more mean tweets about Claude](https://flowentra-virid.vercel.app/)<!-- HN:51097847:end -->
+* [51097847](https://news.social-protocols.org/stats?id=51097847) #30 6 points 2 comments -> [Flowentra – Better than more mean tweets about Claude](https://flowentra-virid.vercel.app/)<!-- HN:51097847:end --><!-- HN:51103319:start -->
+* [51103319](https://news.social-protocols.org/stats?id=51103319) #4 144 points 2 comments -> [Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.](https://github.com/constantterm/gln/tree/main)<!-- HN:51103319:end -->
