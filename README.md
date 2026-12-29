@@ -110,3 +110,6 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [51084326](https://news.social-protocols.org/stats?id=51084326) #15 864 points 30 comments -> [U.S. has launched military strike on Cuba](https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military)<!-- HN:51084326:end --><!-- HN:51093641:start -->
 * [51093641](https://news.social-protocols.org/stats?id=51093641) #27 3 points 2 comments -> [A font that turns everything into asterisks, except hunter2](https://github.com/m8urnett/hunter2)<!-- HN:51093641:end --><!-- HN:51093775:start -->
 * [51093775](https://news.social-protocols.org/stats?id=51093775) #14 10 points 2 comments -> [RedClaw, an open-source red team for AI agents](https://github.com/1clawAI/redclaw)<!-- HN:51093775:end -->
+#### **Tuesday, December 29, 2026**
+<!-- HN:51097847:start -->
+* [51097847](https://news.social-protocols.org/stats?id=51097847) #30 6 points 2 comments -> [Flowentra – Better than more mean tweets about Claude](https://flowentra-virid.vercel.app/)<!-- HN:51097847:end -->
