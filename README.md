@@ -43,14 +43,6 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 
 **NOTE**: always check whether a Story is a duplicate or not: this is a very reasonable reason for removal and unfortunately I have no way of automatically determining it in the service!
 
-#### **Wednesday, December 23, 2026**<!-- HN:51016998:start -->
-* [51016998](https://news.social-protocols.org/stats?id=51016998) #27 5 points 0 comments -> [Show HN: 10s offline scanner for secrets leaked into Cursor/Claude Code logs](https://tools.imuxuan.com/agent-leak-scan/)<!-- HN:51016998:end --><!-- HN:51018462:start -->
-* [51018462](https://news.social-protocols.org/stats?id=51018462) #13 6 points 4 comments -> [Claude's constitution – Our vision for Claude's character](https://www.anthropic.com/constitution)<!-- HN:51018462:end --><!-- HN:51018687:start -->
-* [51018687](https://news.social-protocols.org/stats?id=51018687) #23 4 points 1 comments -> [Did humanity just start a war with an alien race?](https://okossa.com/the-wedding-openai-called-off-7da2b596fa64)<!-- HN:51018687:end --><!-- HN:51018318:start -->
-* [51018318](https://news.social-protocols.org/stats?id=51018318) #28 23 points 2 comments -> [The Aurora Beta is here](https://aurorasilicon.org/blog/aurora-beta/)<!-- HN:51018318:end --><!-- HN:51025680:start -->
-* [51025680](https://news.social-protocols.org/stats?id=51025680) #6 16 points 6 comments -> [Why Nobody Can Find a New Job](https://www.derekthompson.org/p/why-nobody-you-know-can-find-a-new)<!-- HN:51025680:end --><!-- HN:51026544:start -->
-* [51026544](https://news.social-protocols.org/stats?id=51026544) #27 4 points 3 comments -> [Jobs That AI Will Take over First (Is Yours on the List?)](https://upperclasscareer.com/15-jobs-at-high-risk-of-ai-is-yours-on-the-list/)<!-- HN:51026544:end --><!-- HN:51027369:start -->
-* [51027369](https://news.social-protocols.org/stats?id=51027369) #18 115 points 102 comments -> [Auditors Got a Peek Inside Anthropic. They Came Away Spooked](https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/)<!-- HN:51027369:end -->
 #### **Thursday, December 24, 2026**<!-- HN:51034663:start -->
 * [51034663](https://news.social-protocols.org/stats?id=51034663) #18 18 points 1 comments -> [The new programming languages are telling you what your job is now](https://www.theunwindai.com/p/the-new-programming-languages-are-telling-you-what-your-job-is-now)<!-- HN:51034663:end --><!-- HN:51038914:start -->
 * [51038914](https://news.social-protocols.org/stats?id=51038914) #30 7 points 1 comments -> [Experts raise alarm after FDA permits trial to treat cancer with bleach](https://www.washingtonpost.com/health/2026/12/24/experts-raise-alarm-after-fda-permits-trial-treat-cancer-with-bleach/)<!-- HN:51038914:end --><!-- HN:51036197:start -->
