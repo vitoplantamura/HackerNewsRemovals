@@ -109,4 +109,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [51106526](https://news.social-protocols.org/stats?id=51106526) #24 29 points 26 comments -> [I put a 2048 game in front of fake admin routes; bots play it](https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap)<!-- HN:51106526:end -->
 #### **Wednesday, December 30, 2026**
 <!-- HN:51104263:start -->
-* [51104263](https://news.social-protocols.org/stats?id=51104263) #9 450 points 3 comments -> [1700 rave tapes uploaded to the Internet Archive](https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html)<!-- HN:51104263:end -->
+* [51104263](https://news.social-protocols.org/stats?id=51104263) #9 450 points 3 comments -> [1700 rave tapes uploaded to the Internet Archive](https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html)<!-- HN:51104263:end --><!-- HN:51074882:start -->
+* [51074882](https://news.social-protocols.org/stats?id=51074882) #29 10 points 3 comments -> [Hash Algorithm Collision Vulnerabilities on Real-World Files](https://altchan.org/hh/71)<!-- HN:51074882:end -->
