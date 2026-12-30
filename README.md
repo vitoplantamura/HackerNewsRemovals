@@ -107,3 +107,6 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [51097847](https://news.social-protocols.org/stats?id=51097847) #30 6 points 2 comments -> [Flowentra – Better than more mean tweets about Claude](https://flowentra-virid.vercel.app/)<!-- HN:51097847:end --><!-- HN:51103319:start -->
 * [51103319](https://news.social-protocols.org/stats?id=51103319) #4 144 points 2 comments -> [Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.](https://github.com/constantterm/gln/tree/main)<!-- HN:51103319:end --><!-- HN:51106526:start -->
 * [51106526](https://news.social-protocols.org/stats?id=51106526) #24 29 points 26 comments -> [I put a 2048 game in front of fake admin routes; bots play it](https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap)<!-- HN:51106526:end -->
+#### **Wednesday, December 30, 2026**
+<!-- HN:51104263:start -->
+* [51104263](https://news.social-protocols.org/stats?id=51104263) #9 450 points 3 comments -> [1700 rave tapes uploaded to the Internet Archive](https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html)<!-- HN:51104263:end -->
