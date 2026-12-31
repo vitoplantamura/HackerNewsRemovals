@@ -112,4 +112,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 #### **Thursday, December 31, 2026**
 <!-- HN:51129979:start -->
 * [51129979](https://news.social-protocols.org/stats?id=51129979) #6 31 points 9 comments -> [Where to find me (fasterthanlime leaves the Rust community)](https://fasterthanli.me/articles/where-to-find-me-2027)<!-- HN:51129979:end --><!-- HN:51132182:start -->
-* [51132182](https://news.social-protocols.org/stats?id=51132182) #26 5 points 0 comments -> [Why Anthropic's Reckoning Could Eclipse FTX: The 'Altruism' Cult Strikes Again](https://imagine27.com/post/altruism-cult-communism-in-sf/)<!-- HN:51132182:end -->
+* [51132182](https://news.social-protocols.org/stats?id=51132182) #26 5 points 0 comments -> [Why Anthropic's Reckoning Could Eclipse FTX: The 'Altruism' Cult Strikes Again](https://imagine27.com/post/altruism-cult-communism-in-sf/)<!-- HN:51132182:end --><!-- HN:51133761:start -->
+* [51133761](https://news.social-protocols.org/stats?id=51133761) #10 21 points 41 comments -> [Titanium Cutting Boards Tested – Worst for Knife Dulling](https://prudentreviews.com/titanium-stainless-steel-cutting-boards-review/)<!-- HN:51133761:end -->
