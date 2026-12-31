@@ -109,3 +109,6 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [51090634](https://news.social-protocols.org/stats?id=51090634) #26 7 points 1 comments -> [Finding the Cattle Queen](https://www.nplusonemag.com/online-only/online-only/finding-the-cattle-queen/)<!-- HN:51090634:end --><!-- HN:51122040:start -->
 * [51122040](https://news.social-protocols.org/stats?id=51122040) #20 10 points 8 comments -> [We studied the passwords everyone picks. Here's what we'd pick instead](https://totemkeys.com/password-patterns/)<!-- HN:51122040:end --><!-- HN:51093009:start -->
 * [51093009](https://news.social-protocols.org/stats?id=51093009) #21 9 points 3 comments -> [The Linux router that ran out of memory without leaking buffers](https://blog.radix63.dk/posts/router-out-of-memory/)<!-- HN:51093009:end -->
+#### **Thursday, December 31, 2026**
+<!-- HN:51129979:start -->
+* [51129979](https://news.social-protocols.org/stats?id=51129979) #6 31 points 9 comments -> [Where to find me (fasterthanlime leaves the Rust community)](https://fasterthanli.me/articles/where-to-find-me-2027)<!-- HN:51129979:end -->
