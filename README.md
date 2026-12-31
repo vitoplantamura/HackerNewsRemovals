@@ -111,4 +111,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [51093009](https://news.social-protocols.org/stats?id=51093009) #21 9 points 3 comments -> [The Linux router that ran out of memory without leaking buffers](https://blog.radix63.dk/posts/router-out-of-memory/)<!-- HN:51093009:end -->
 #### **Thursday, December 31, 2026**
 <!-- HN:51129979:start -->
-* [51129979](https://news.social-protocols.org/stats?id=51129979) #6 31 points 9 comments -> [Where to find me (fasterthanlime leaves the Rust community)](https://fasterthanli.me/articles/where-to-find-me-2027)<!-- HN:51129979:end -->
+* [51129979](https://news.social-protocols.org/stats?id=51129979) #6 31 points 9 comments -> [Where to find me (fasterthanlime leaves the Rust community)](https://fasterthanli.me/articles/where-to-find-me-2027)<!-- HN:51129979:end --><!-- HN:51132182:start -->
+* [51132182](https://news.social-protocols.org/stats?id=51132182) #26 5 points 0 comments -> [Why Anthropic's Reckoning Could Eclipse FTX: The 'Altruism' Cult Strikes Again](https://imagine27.com/post/altruism-cult-communism-in-sf/)<!-- HN:51132182:end -->
