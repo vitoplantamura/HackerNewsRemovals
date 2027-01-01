@@ -184,3 +184,12 @@
 * [51036267](https://news.ycombinator.com/item?id=51036267) #21 568 points 4 comments -> [Meta Glasses Banned in the Netherlands](https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602)<!-- HN:51036267:end --><!-- HN:51038772:start -->
 * [51038772](https://news.ycombinator.com/item?id=51038772) #23 5 points 1 comments -> [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0)<!-- HN:51038772:end --><!-- HN:51042366:start -->
 * [51042366](https://news.ycombinator.com/item?id=51042366) #12 8 points 0 comments -> [Nvidia chips found in Iranian drones used against U.S. forces](https://coldwar2.org/report-nvidia-chips-found-in/)<!-- HN:51042366:end -->
+#### **Friday, December 25, 2026**
+<!-- HN:51045715:start -->
+* [51045715](https://news.ycombinator.com/item?id=51045715) #17 5 points 2 comments -> [Apocalypse Warning System](https://apocalypse.watch/)<!-- HN:51045715:end --><!-- HN:51049178:start -->
+* [51049178](https://news.ycombinator.com/item?id=51049178) #3 133 points 2 comments -> [Ruby 4.1.0 Released](https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/)<!-- HN:51049178:end --><!-- HN:51050613:start -->
+* [51050613](https://news.ycombinator.com/item?id=51050613) #8 8 points 0 comments -> [Meta's AI bot hit us 7,660 times in 6 days. Facebook tells such bots: keep out](https://newscompass.live/metas-ai-bot-came-to-us-7660-times-in-six-days-facebook-tells-such-bots-to-keep-out/)<!-- HN:51050613:end --><!-- HN:51050450:start -->
+* [51050450](https://news.ycombinator.com/item?id=51050450) #12 12 points 1 comments -> [Show HN: Pinterest for Sideprojects](https://hacklab.so)<!-- HN:51050450:end --><!-- HN:51050732:start -->
+* [51050732](https://news.ycombinator.com/item?id=51050732) #22 10 points 5 comments -> [$200 Snapdragon C (ARM) Laptop 4GB/128GB](https://www.walmart.com/ip/OmniBook-3-16-4-128-QC/20663463409)<!-- HN:51050732:end --><!-- HN:51049653:start -->
+* [51049653](https://news.ycombinator.com/item?id=51049653) #15 65 points 2 comments -> [What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4](https://codewithrails.com/blog/ruby-4-1-whats-new/)<!-- HN:51049653:end --><!-- HN:51050863:start -->
+* [51050863](https://news.ycombinator.com/item?id=51050863) #22 14 points 1 comments -> [A proposal for a new KDE design system](https://thelibre.news/a-proposal-for-a-new-kde-styling-system/)<!-- HN:51050863:end -->
