@@ -107,4 +107,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [51133761](https://news.social-protocols.org/stats?id=51133761) #10 21 points 41 comments -> [Titanium Cutting Boards Tested – Worst for Knife Dulling](https://prudentreviews.com/titanium-stainless-steel-cutting-boards-review/)<!-- HN:51133761:end --><!-- HN:51130170:start -->
 * [51130170](https://news.social-protocols.org/stats?id=51130170) #2 1321 points 1 comments -> [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)<!-- HN:51130170:end -->
 #### **Friday, January 1, 2027**<!-- HN:51140847:start -->
-* [51140847](https://news.social-protocols.org/stats?id=51140847) #21 20 points 4 comments -> [Unkernel](https://simonwillison.net/2026/Dec/31/unkernel/)<!-- HN:51140847:end -->
+* [51140847](https://news.social-protocols.org/stats?id=51140847) #21 20 points 4 comments -> [Unkernel](https://simonwillison.net/2026/Dec/31/unkernel/)<!-- HN:51140847:end --><!-- HN:51141937:start -->
+* [51141937](https://news.social-protocols.org/stats?id=51141937) #1 89 points 34 comments -> [Chat titles and location data erroneously shared with fraud prevention provider](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider)<!-- HN:51141937:end -->
