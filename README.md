@@ -43,16 +43,6 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 
 **NOTE**: always check whether a Story is a duplicate or not: this is a very reasonable reason for removal and unfortunately I have no way of automatically determining it in the service!
 
-#### **Saturday, December 26, 2026**
-<!-- HN:51056397:start -->
-* [51056397](https://news.social-protocols.org/stats?id=51056397) #16 4 points 0 comments -> [How to influence your coworker's agents](https://sitong.dev/writing/how-to-influence-your-coworkers-agents/)<!-- HN:51056397:end --><!-- HN:51059162:start -->
-* [51059162](https://news.social-protocols.org/stats?id=51059162) #23 4 points 1 comments -> [One flipped bit on a 1979 Soviet interface sent a Russian missile into Finland](https://100toolkit.com/blog/kh101-finland/)<!-- HN:51059162:end --><!-- HN:51059143:start -->
-* [51059143](https://news.social-protocols.org/stats?id=51059143) #7 11 points 1 comments -> [Claude Opus 5.6 Sabotaged My App Behind 98 Green PRs](https://levi-blog.pages.dev/blog/claude-opus-5-6-codebase-sabotage-audit-en/)<!-- HN:51059143:end --><!-- HN:51060725:start -->
-* [51060725](https://news.social-protocols.org/stats?id=51060725) #30 5 points 0 comments -> [Scientists Discover 'Giant Ring' in Space That Defies the Laws of the Universe](https://www.404media.co/scientists-discover-giant-ring-in-space-that-defies-the-laws-of-the-universe/)<!-- HN:51060725:end --><!-- HN:51061116:start -->
-* [51061116](https://news.social-protocols.org/stats?id=51061116) #21 7 points 5 comments -> [If AI is so good, why is no one using it?](https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy)<!-- HN:51061116:end --><!-- HN:51060984:start -->
-* [51060984](https://news.social-protocols.org/stats?id=51060984) #20 10 points 0 comments -> [How lab-made lightning is creating cleaner fertiliser](https://www.bbc.com/future/article/20261210-how-lab-made-lightning-is-creating-cleaner-fertiliser-without-fossil-fuels)<!-- HN:51060984:end --><!-- HN:51060978:start -->
-* [51060978](https://news.social-protocols.org/stats?id=51060978) #13 28 points 40 comments -> [German voice actors who fear being dubbed out of existence by AI](https://www.bbc.com/news/articles/c3rrr5gdreveo)<!-- HN:51060978:end --><!-- HN:51061201:start -->
-* [51061201](https://news.social-protocols.org/stats?id=51061201) #17 30 points 14 comments -> [One Flipped Bit Sent Russian Missile into Finland](https://100toolkit.com/blog/kh101-finland/)<!-- HN:51061201:end -->
 #### **Sunday, December 27, 2026**
 <!-- HN:51068337:start -->
 * [51068337](https://news.social-protocols.org/stats?id=51068337) #21 6 points 1 comments -> [Made a tiny hosting and mail panel for 256-512MB VPS boxes](https://github.com/goigarg/shivpanel)<!-- HN:51068337:end --><!-- HN:51068444:start -->
