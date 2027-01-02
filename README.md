@@ -108,4 +108,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [51150192](https://news.social-protocols.org/stats?id=51150192) #2 267 points 2 comments -> [Oopsie: A new project from Matt Godbolt](https://ooopsie.dev/#program=sum-array)<!-- HN:51150192:end -->
 #### **Saturday, January 2, 2027**<!-- HN:51159706:start -->
 * [51159706](https://news.social-protocols.org/stats?id=51159706) #2 -> [Rogue Dictatorship with Nuclear Capabilities Attacks yet Another Country](https://www.betootaadvocate.com/rogue-3rd-world-dictatorship-with-nuclear-capabilities-attacks-yet-another-country/)<!-- HN:51159706:end --><!-- HN:51159726:start -->
-* [51159726](https://news.social-protocols.org/stats?id=51159726) #12 8 points 1 comments -> [Yes, you can easily buy followers](https://smmsky.com/)<!-- HN:51159726:end -->
+* [51159726](https://news.social-protocols.org/stats?id=51159726) #12 8 points 1 comments -> [Yes, you can easily buy followers](https://smmsky.com/)<!-- HN:51159726:end --><!-- HN:51159923:start -->
+* [51159923](https://news.social-protocols.org/stats?id=51159923) #10 9 points 11 comments -> [Super Mario Bros Game (Nostalgia)](https://super-mario.tarun.io/)<!-- HN:51159923:end -->
