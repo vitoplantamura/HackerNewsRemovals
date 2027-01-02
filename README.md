@@ -109,4 +109,5 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 #### **Saturday, January 2, 2027**<!-- HN:51159706:start -->
 * [51159706](https://news.social-protocols.org/stats?id=51159706) #2 -> [Rogue Dictatorship with Nuclear Capabilities Attacks yet Another Country](https://www.betootaadvocate.com/rogue-3rd-world-dictatorship-with-nuclear-capabilities-attacks-yet-another-country/)<!-- HN:51159706:end --><!-- HN:51159726:start -->
 * [51159726](https://news.social-protocols.org/stats?id=51159726) #12 8 points 1 comments -> [Yes, you can easily buy followers](https://smmsky.com/)<!-- HN:51159726:end --><!-- HN:51159923:start -->
-* [51159923](https://news.social-protocols.org/stats?id=51159923) #10 9 points 11 comments -> [Super Mario Bros Game (Nostalgia)](https://super-mario.tarun.io/)<!-- HN:51159923:end -->
+* [51159923](https://news.social-protocols.org/stats?id=51159923) #10 9 points 11 comments -> [Super Mario Bros Game (Nostalgia)](https://super-mario.tarun.io/)<!-- HN:51159923:end --><!-- HN:51121170:start -->
+* [51121170](https://news.social-protocols.org/stats?id=51121170) #20 4 points 1 comments -> [I built an open source brush that follows surfaces in a photo](https://github.com/arunramana/photocraft)<!-- HN:51121170:end -->
