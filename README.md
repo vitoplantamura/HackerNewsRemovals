@@ -106,3 +106,6 @@ Using the [official HN API](https://github.com/HackerNews/API), the service fetc
 * [51143884](https://news.social-protocols.org/stats?id=51143884) #2 954 points 2 comments -> [Codex Desktop sends raw Git diffs to analytics with analytics disabled](https://github.com/openai/codex/issues/71902)<!-- HN:51143884:end --><!-- HN:51149416:start -->
 * [51149416](https://news.social-protocols.org/stats?id=51149416) #6 7 points 1 comments -> [Nvidia Woes Could Be Forgotten in 2027 – All IT Needs to Do Is Release New GPUs](https://stockduty.xyz/signals/gdelt_nvidia_woes_could_be_forgotten_in_2027_a_aabbefe1)<!-- HN:51149416:end --><!-- HN:51150192:start -->
 * [51150192](https://news.social-protocols.org/stats?id=51150192) #2 267 points 2 comments -> [Oopsie: A new project from Matt Godbolt](https://ooopsie.dev/#program=sum-array)<!-- HN:51150192:end -->
+#### **Saturday, January 2, 2027**
+<!-- HN:51155017:start -->
+* [51155017](https://news.social-protocols.org/stats?id=51155017) #13 21 points 8 comments -> [Gemini 4 Neon is in a sustained nerf](https://www.nerfcheck.com)<!-- HN:51155017:end -->
